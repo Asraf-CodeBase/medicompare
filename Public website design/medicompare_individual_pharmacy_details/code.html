@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-tint": "#0f6a60", "on-primary-fixed-variant": "#005048", "on-primary-container": "#9be8dc", "on-secondary-container": "#007233", "on-primary-fixed": "#00201c", "surface-container": "#e6eeff", "surface-container-high": "#dee9fc", "on-secondary-fixed": "#00210a", "on-error": "#ffffff", "tertiary-fixed-dim": "#ffb68e", "on-surface-variant": "#3f4947", "tertiary": "#783400", "on-background": "#121c2a", "secondary-fixed": "#95f8a7", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#763300", "primary-fixed-dim": "#87d5c8", "on-primary": "#ffffff", "tertiary-container": "#9d4600", "on-tertiary-fixed": "#331200", "surface-container-low": "#eff4ff", "error": "#ba1a1a", "surface-dim": "#d0dbed", "on-secondary": "#ffffff", "inverse-surface": "#27313f", "background": "#f8f9ff", "on-error-container": "#93000a", "on-tertiary-container": "#ffd1b9", "tertiary-fixed": "#ffdbca", "error-container": "#ffdad6", "surface": "#f8f9ff", "primary-fixed": "#a3f1e4", "outline-variant": "#bec9c6", "outline": "#6f7977", "secondary-fixed-dim": "#79db8d", "surface-container-lowest": "#ffffff", "primary": "#005149", "inverse-primary": "#87d5c8", "secondary-container": "#92f5a4", "surface-bright": "#f8f9ff", "on-surface": "#121c2a", "inverse-on-surface": "#eaf1ff", "on-secondary-fixed-variant": "#005323", "surface-variant": "#d9e3f6", "surface-container-highest": "#d9e3f6", "secondary": "#006d30", "primary-container": "#116b61" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "margin-desktop": "2.5rem", "space-sm": "0.5rem", "margin": "1rem", "margin-tablet": "1.5rem", "space-lg": "1.5rem", "gutter-desktop": "1.5rem", "gutter": "1rem", "space-xs": "0.25rem", "space-xl": "2rem", "space-md": "1rem" }, "fontFamily": { "label-md": [ "Inter" ], "body-sm": [ "Inter" ], "label-sm": [ "Inter" ], "display-lg": [ "Manrope" ], "headline-lg": [ "Manrope" ], "price-table": [ "Manrope" ], "display-lg-mobile": [ "Manrope" ], "headline-md": [ "Manrope" ], "headline-sm": [ "Manrope" ], "body-lg": [ "Inter" ], "body-md": [ "Inter" ], "label-lg": [ "Inter" ], "headline-lg-mobile": [ "Manrope" ], "price-hero": [ "Manrope" ] }, "fontSize": { "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "display-lg": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-lg": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "price-table": [ "18px", { "lineHeight": "22px", "fontWeight": "700" } ], "display-lg-mobile": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "headline-md": [ "20px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" } ], "headline-sm": [ "16px", { "lineHeight": "22px", "fontWeight": "600" } ], "body-lg": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "body-md": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-lg": [ "14px", { "lineHeight": "20px", "fontWeight": "600" } ], "headline-lg-mobile": [ "22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "price-hero": [ "28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "800" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-xs" data-path="medicine-search" href="#"><div class="w-9 h-9 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[22px]">local_pharmacy</span></div><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">MediCompare</span></a><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span><span class="font-label-sm text-label-sm font-semibold">Koramangala, Bengaluru</span><span class="font-label-sm text-label-sm text-on-surface-variant font-normal">560034</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-semibold rounded-lg"><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="medicine-search" href="#">Medicine Search</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="nearby-pharmacies" href="#">Nearby Pharmacies</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="for-pharmacies" href="#">For Pharmacies</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-block font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="sign-in" href="#">Sign In</a><a class="inline-flex items-center justify-center h-10 px-space-md rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md transition-colors" data-path="nearby-pharmacies" href="#"><span class="material-symbols-outlined mr-space-xs text-[18px]">my_location</span><span>Find Stores</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-64px)]"><div class="flex flex-col w-full">
+<!-- QA Simulation State Switcher Bar -->
+<aside aria-label="Development QA State Switcher" class="w-full bg-surface-container-high py-space-xs px-margin md:px-margin-tablet lg:px-margin-desktop shadow-sm">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs shrink-0">
+<span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold">QA</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Simulation States:</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs text-label-sm font-label-sm w-full md:w-auto">
+<button class="px-space-sm py-1 rounded bg-primary text-on-primary font-semibold shadow-xs transition-colors" id="qa-btn-verified" onclick="switchState('verified')" type="button">
+          1. Verified Profile (Default)
+        </button>
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" id="qa-btn-pending" onclick="switchState('pending')" type="button">
+          2. Form 20/21 Pending
+        </button>
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" id="qa-btn-no-offers" onclick="switchState('no-offers')" type="button">
+          3. No Offers Listed
+        </button>
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" id="qa-btn-stale" onclick="switchState('stale')" type="button">
+          4. Outdated Info (&gt;48h)
+        </button>
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" id="qa-btn-no-phone" onclick="switchState('no-phone')" type="button">
+          5. Contact Unavailable
+        </button>
+</div>
+</div>
+</aside>
+<!-- Main Viewport Wrap -->
+<div class="w-full max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg flex flex-col gap-space-lg">
+<!-- Breadcrumb Hierarchy -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant flex-wrap">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Bengaluru Urban</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Nearby Pharmacies</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface font-semibold" id="breadcrumb-title">Pradhan Mantri Jan Aushadhi Kendra #412</span>
+</nav>
+<!-- Outdated Notice Banner (State 4) -->
+<div class="hidden p-space-md rounded-xl bg-surface-container-low shadow-sm" id="state-stale-banner">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[24px] shrink-0 mt-0.5">update_disabled</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-tertiary font-bold">Price &amp; Inventory Staleness Warning</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+            This dispensary’s last inventory ledger sync was recorded over 54 hours ago. Listed subsidized rates and quantity statuses may differ from physical counter inventory. Contact the store supervisor directly before visiting.
+          </p>
+</div>
+</div>
+</div>
+<!-- Verification Pending Notice Banner (State 2) -->
+<div class="hidden p-space-md rounded-xl bg-surface-container-low shadow-sm" id="state-pending-banner">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[24px] shrink-0 mt-0.5">pending_actions</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-secondary font-bold">Regulatory Credential Review in Progress</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+            Form 20/21 Retail Drug License documentation submitted under application reference <code class="font-semibold text-on-surface">APP-KA-2025-0819</code>. Physical validation by the zonal Drug Inspectorate is pending. Pricing data is self-reported by chemist staff.
+          </p>
+</div>
+</div>
+</div>
+<!-- Pharmacy Profile Header Card -->
+<section class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg">
+<div class="flex flex-col lg:flex-row lg:items-start justify-between gap-space-lg">
+<!-- Header Left Info -->
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md">
+<span class="material-symbols-outlined text-[14px]">local_pharmacy</span>
+<span>Govt. Subsidized Generic Kendra</span>
+</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container text-primary font-label-md text-label-md" id="badge-verification">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+<span>Drug License KA-BLR-0412/2023 Verified</span>
+</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-1 font-bold" id="kendra-title">
+            Pradhan Mantri Jan Aushadhi Kendra #412
+          </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Operated under the Pharmaceuticals &amp; Medical Devices Bureau of India (PMBI). Provides quality generic therapeutic formulations at regulated citizen pricing.
+          </p>
+<!-- Disclaimer pill on verification neutrality -->
+<div class="flex items-center gap-space-xs p-space-xs px-space-sm rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm mt-1">
+<span class="material-symbols-outlined text-[14px] text-primary">policy</span>
+<span>Verification indicates Form 20/21 licensure cross-checked against Karnataka State Drug Control authority; not a commercial recommendation.</span>
+</div>
+</div>
+<!-- Header Actions CTAs -->
+<div class="flex flex-col sm:flex-row lg:flex-col gap-space-xs shrink-0 sm:self-start lg:w-64">
+<a class="flex items-center justify-center gap-space-xs h-11 px-space-md rounded bg-secondary hover:bg-secondary-fixed-dim text-on-secondary font-label-lg text-label-lg shadow-sm transition-colors text-center" href="tel:+918025524110" id="btn-call-chemist">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span>Call Chemist</span>
+</a>
+<a class="hidden flex items-center justify-center gap-space-xs h-11 px-space-md rounded bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg cursor-not-allowed" id="btn-phone-disabled">
+<span class="material-symbols-outlined text-[20px]">phone_disabled</span>
+<span>Phone Not Listed</span>
+</a>
+<a class="flex items-center justify-center gap-space-xs h-11 px-space-md rounded bg-surface-container-low hover:bg-surface-container text-primary font-label-lg text-label-lg transition-colors text-center" href="https://maps.google.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">directions</span>
+<span>Directions (0.9 km)</span>
+</a>
+<button class="flex items-center justify-center gap-space-xs py-1.5 text-on-surface-variant hover:text-error font-label-sm text-label-sm transition-colors" onclick="toggleModal(true)" type="button">
+<span class="material-symbols-outlined text-[14px]">flag</span>
+<span>Report Outdated / Incorrect Info</span>
+</button>
+</div>
+</div>
+<!-- Quick Metadata Grid Bar -->
+<div class="pt-space-md bg-surface-container-low p-space-md rounded-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Address metadata -->
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">location_on</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Location</span>
+<span class="font-body-md text-body-md text-on-surface font-medium leading-snug">4th Block, Koramangala</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">0.9 km away • Pin 560034</span>
+</div>
+</div>
+<!-- Hours metadata -->
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">schedule</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Today's Hours</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold text-secondary">Open: 09:00 AM – 08:30 PM</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lunch break: 01:30 – 02:30 PM</span>
+</div>
+</div>
+<!-- Contact Phone metadata -->
+<div class="flex items-start gap-space-xs" id="meta-phone-card">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">support_agent</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Kendra Counter</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold" id="disp-phone">+91 80 2552 4110</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="disp-desk">Direct counter operator</span>
+</div>
+</div>
+<!-- Freshness sync metadata -->
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">sync</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Latest Stock Sync</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold" id="disp-sync-time">35 minutes ago</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="disp-sync-agent">By PMBI Zonal Officer</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Two-Column Architecture: Main Inventory Area (68%) & Sidebar Modules (32%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT MAIN CONTENT: In-store Verified Stock & Pricing (8 cols / ~68%) -->
+<main class="lg:col-span-8 flex flex-col gap-space-md">
+<!-- Inventory Section Header -->
+<section class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div>
+<div class="flex items-center gap-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">Reported Formulations &amp; Pricing</h2>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold" id="inventory-count-badge">18 Reported</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                Prices matched directly against DPCO regulatory ceilings and citizen subsidy catalogs.
+              </p>
+</div>
+<div class="flex items-center gap-space-xs self-start sm:self-auto">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sort:</span>
+<select aria-label="Sort medicines" class="bg-surface-container-low text-on-surface font-label-sm text-label-sm rounded p-1.5 focus:outline-none focus:bg-surface-container" id="sort-select" onchange="applySorting()">
+<option value="savings">Highest Savings %</option>
+<option value="price-asc">Price: Low to High</option>
+<option value="recent">Recently Updated</option>
+<option value="alpha">Alphabetical (A-Z)</option>
+</select>
+</div>
+</div>
+<!-- Internal Search Bar & Filter Chips -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-3 text-[18px] text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low focus:bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/70 rounded-lg pl-9 pr-space-md py-2.5 font-body-md text-body-md transition-colors focus:shadow-xs focus:outline-none" id="search-input" oninput="handleSearch()" placeholder="Search within this store (e.g. Paracetamol, Metformin, Pantoprazole)..." type="text"/>
+</div>
+<!-- Taxonomy Filter Pills -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1" id="filter-pill-group">
+<button class="category-pill active-pill shrink-0 px-space-sm py-1 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-xs transition-colors" onclick="filterCategory('all', this)" type="button">
+                All Formulations (18)
+              </button>
+<button class="category-pill shrink-0 px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" onclick="filterCategory('chronic', this)" type="button">
+                Chronic Care (7)
+              </button>
+<button class="category-pill shrink-0 px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" onclick="filterCategory('fever', this)" type="button">
+                Fever &amp; Analgesic (4)
+              </button>
+<button class="category-pill shrink-0 px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" onclick="filterCategory('gastro', this)" type="button">
+                Gastro / Antacid (3)
+              </button>
+<button class="category-pill shrink-0 px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" onclick="filterCategory('respiratory', this)" type="button">
+                Respiratory / Anti-allergy (4)
+              </button>
+</div>
+</div>
+</section>
+<!-- Empty State Container (State 3 - No Offers) -->
+<section class="hidden p-space-xl bg-surface-container-lowest rounded-xl shadow-sm text-center flex-col items-center justify-center gap-space-md py-16" id="state-no-offers-view">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[32px]">inventory_2</span>
+</div>
+<div class="max-w-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">No Active Offers Reported Currently</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              This pharmacy location has not uploaded its stock register or pricing sheets within the active window. You can still reach them by phone or submit a counter price receipt.
+            </p>
+</div>
+<div class="flex items-center gap-space-sm">
+<a class="px-space-md py-2 rounded bg-primary text-on-primary font-label-md text-label-md" href="tel:+918025524110">Call Pharmacy Counter</a>
+<button class="px-space-md py-2 rounded bg-surface-container text-primary font-label-md text-label-md" onclick="toggleModal(true)" type="button">Contribute Stock Info</button>
+</div>
+</section>
+<!-- Medicine Listings Feed -->
+<div class="flex flex-col gap-space-sm" id="medicine-list">
+<!-- Item 1: Paracetamol 650mg -->
+<article class="medicine-item p-space-md bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col md:flex-row md:items-center justify-between gap-space-md" data-category="fever" data-name="Paracetamol Tablets IP 650mg" data-price="11" data-savings="68">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">medication</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-space-xs flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Paracetamol Tablets IP 650mg</h3>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-primary font-label-sm text-label-sm font-semibold">Generic Salt</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Solid Oral Immediate-Release Tablet • Strip of 10 Tablets • Mfd: Bureau of Pharma PSUs of India (BPPI)
+                </p>
+<div class="flex items-center gap-space-sm mt-1.5 flex-wrap">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Reported In Stock (Verified 35m ago)</span>
+</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Schedule H (Rx Needed)</span>
+</div>
+</div>
+</div>
+<!-- Price & Action Section -->
+<div class="flex md:flex-col items-end justify-between md:justify-center gap-space-xs shrink-0 pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<div class="flex items-baseline gap-space-xs md:justify-end">
+<span class="font-price-hero text-price-hero text-on-surface font-extrabold">₹11.00</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">₹34.15</span>
+</div>
+<div class="flex items-center gap-space-xs md:justify-end">
+<span class="font-label-sm text-label-sm text-secondary font-bold">68% lower than MRP</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(₹1.10/tab)</span>
+</div>
+</div>
+<a class="px-space-md py-1.5 rounded bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors whitespace-nowrap" href="#">
+                Compare Salts
+              </a>
+</div>
+</article>
+<!-- Item 2: Telmisartan 40mg -->
+<article class="medicine-item p-space-md bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col md:flex-row md:items-center justify-between gap-space-md" data-category="chronic" data-name="Telmisartan Tablets IP 40mg" data-price="14" data-savings="87">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">vital_signs</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-space-xs flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Telmisartan Tablets IP 40mg</h3>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-primary font-label-sm text-label-sm font-semibold">Hypertension / Cardiovascular</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Solid Oral Tablet • Strip of 10 Tablets • Subsidized Generic (PMBJP Catalogue Code: 432)
+                </p>
+<div class="flex items-center gap-space-sm mt-1.5 flex-wrap">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Recently Reported In Stock</span>
+</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sync: Today 08:30 AM</span>
+</div>
+</div>
+</div>
+<!-- Price & Action Section -->
+<div class="flex md:flex-col items-end justify-between md:justify-center gap-space-xs shrink-0 pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<div class="flex items-baseline gap-space-xs md:justify-end">
+<span class="font-price-hero text-price-hero text-on-surface font-extrabold">₹14.00</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">₹110.00</span>
+</div>
+<div class="flex items-center gap-space-xs md:justify-end">
+<span class="font-label-sm text-label-sm text-secondary font-bold">87% lower than MRP</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(₹1.40/tab)</span>
+</div>
+</div>
+<a class="px-space-md py-1.5 rounded bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors whitespace-nowrap" href="#">
+                Compare Salts
+              </a>
+</div>
+</article>
+<!-- Item 3: Metformin 500mg -->
+<article class="medicine-item p-space-md bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col md:flex-row md:items-center justify-between gap-space-md" data-category="chronic" data-name="Metformin Hydrochloride PR Tablets IP 500mg" data-price="9.5" data-savings="70">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">water_drop</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-space-xs flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Metformin HCl PR Tablets IP 500mg</h3>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-primary font-label-sm text-label-sm font-semibold">Diabetes Care</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Prolonged-Release Tablet • Strip of 10 Tablets • Bioequivalent Generic Formulation
+                </p>
+<div class="flex items-center gap-space-sm mt-1.5 flex-wrap">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>High Quantity On Shelf</span>
+</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Updated 1 hr ago</span>
+</div>
+</div>
+</div>
+<!-- Price & Action Section -->
+<div class="flex md:flex-col items-end justify-between md:justify-center gap-space-xs shrink-0 pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<div class="flex items-baseline gap-space-xs md:justify-end">
+<span class="font-price-hero text-price-hero text-on-surface font-extrabold">₹9.50</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">₹32.00</span>
+</div>
+<div class="flex items-center gap-space-xs md:justify-end">
+<span class="font-label-sm text-label-sm text-secondary font-bold">70% savings vs MRP</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(₹0.95/tab)</span>
+</div>
+</div>
+<a class="px-space-md py-1.5 rounded bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors whitespace-nowrap" href="#">
+                Compare Salts
+              </a>
+</div>
+</article>
+<!-- Item 4: Pantoprazole 40mg -->
+<article class="medicine-item p-space-md bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col md:flex-row md:items-center justify-between gap-space-md" data-category="gastro" data-name="Pantoprazole Gastro-Resistant Tablets IP 40mg" data-price="16" data-savings="88">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">sanitizer</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-space-xs flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Pantoprazole Tablets IP 40mg</h3>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-primary font-label-sm text-label-sm font-semibold">Antacid / PPI</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Gastro-Resistant Enteric Coated • Strip of 10 Tablets • NLEM Essential Drug
+                </p>
+<div class="flex items-center gap-space-sm mt-1.5 flex-wrap">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-tertiary font-semibold">
+<span class="material-symbols-outlined text-[14px]">help</span>
+<span>Needs Confirmation (Limited Strips)</span>
+</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Call before travel</span>
+</div>
+</div>
+</div>
+<!-- Price & Action Section -->
+<div class="flex md:flex-col items-end justify-between md:justify-center gap-space-xs shrink-0 pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<div class="flex items-baseline gap-space-xs md:justify-end">
+<span class="font-price-hero text-price-hero text-on-surface font-extrabold">₹16.00</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">₹142.80</span>
+</div>
+<div class="flex items-center gap-space-xs md:justify-end">
+<span class="font-label-sm text-label-sm text-secondary font-bold">88% lower than brand</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(₹1.60/tab)</span>
+</div>
+</div>
+<a class="px-space-md py-1.5 rounded bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors whitespace-nowrap" href="#">
+                Compare Salts
+              </a>
+</div>
+</article>
+<!-- Item 5: Montelukast & Levocetirizine -->
+<article class="medicine-item p-space-md bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col md:flex-row md:items-center justify-between gap-space-md opacity-90" data-category="respiratory" data-name="Montelukast &amp; Levocetirizine Dihydrochloride Tablets" data-price="24" data-savings="85">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center text-outline shrink-0">
+<span class="material-symbols-outlined text-[26px]">air</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-space-xs flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Montelukast &amp; Levocetirizine Tablets</h3>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-semibold">Anti-Allergic</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Film-coated Tablet (10mg + 5mg) • Strip of 10 Tablets • BPPI Code: 1109
+                </p>
+<div class="flex items-center gap-space-sm mt-1.5 flex-wrap">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-error font-semibold">
+<span class="material-symbols-outlined text-[14px]">cancel</span>
+<span>Reported Out of Stock (Replenishment due tomorrow)</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Price & Action Section -->
+<div class="flex md:flex-col items-end justify-between md:justify-center gap-space-xs shrink-0 pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<div class="flex items-baseline gap-space-xs md:justify-end">
+<span class="font-price-hero text-price-hero text-on-surface font-extrabold">₹24.00</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">₹165.00</span>
+</div>
+<div class="flex items-center gap-space-xs md:justify-end">
+<span class="font-label-sm text-label-sm text-secondary font-bold">85% discount</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(₹2.40/tab)</span>
+</div>
+</div>
+<a class="px-space-md py-1.5 rounded bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md transition-colors whitespace-nowrap" href="#">
+                Find Alternative Store
+              </a>
+</div>
+</article>
+</div>
+<!-- Inventory Footer Advisory & Pagination -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md p-space-md bg-surface-container-low rounded-xl">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Displaying 5 of 18 verified listings • Stock ledger refreshed bi-daily by zonal coordinators.
+          </p>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-1.5 rounded bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm shadow-xs hover:text-on-surface transition-colors cursor-pointer" type="button">
+              View All 18 Formulations
+            </button>
+</div>
+</div>
+<!-- Citizen Reminder Banner -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+<span class="font-semibold text-on-surface">Consumer Advisory:</span> Subsidized medicines in Jan Aushadhi Kendras have the exact same active pharmaceutical ingredients (APIs), potency, and pharmacological bioequivalence as prominent retail brands. Prescriptions written with brand names can be legally fulfilled with generic chemical equivalents as per the National Medical Commission (NMC) regulations.
+          </p>
+</div>
+</main>
+<!-- RIGHT SIDEBAR: Location, Map, Timings, Pharmacist, and Compliance Audit (4 cols / ~32%) -->
+<aside aria-label="Pharmacy Location, Timings and Credential Details" class="lg:col-span-4 flex flex-col gap-space-md">
+<!-- MODULE 1: Location & Interactive Map Module -->
+<section class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Store Location</h3>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">0.9 km from Koramangala</span>
+</div>
+<!-- Map View with data-location -->
+<div class="w-full h-44 rounded-lg bg-surface-container-high bg-cover bg-center relative overflow-hidden flex items-end p-space-sm" data-location="BDA Complex, 4th Block, Koramangala, Bengaluru, Karnataka 560034" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAenhxSSYRCF36wwgnxqP-5i17Ps_JFh5Xi8_8l9_tIwHzwMhahAxJY05sbRaYMlJ4bN3AyRg2hxPkvQa8kU_QUbibuYncQSQhEccafV7yEpkiSKtI-XX4WllOXuhzUVqCPkLwjISd_fo51UEp9mkzrCY5nZC9iT_bWnkYFILL1pdVL6ygxdcrA9hCWM1pqITz1JI9uzz2rZl1LshjZkOoZWRG6D8MS8dIojHonD873')">
+<div class="bg-surface-container-lowest/95 backdrop-blur-xs p-2 rounded flex items-center gap-2 shadow-xs w-full">
+<span class="material-symbols-outlined text-primary text-[18px]">near_me</span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium truncate">BDA Shopping Complex, 4th Block</span>
+</div>
+</div>
+<!-- Physical Landmark Description -->
+<div class="flex flex-col gap-space-xs text-body-sm font-body-sm text-on-surface-variant">
+<p class="text-on-surface font-medium">
+              Ground Floor, Shop #8, Adjacent to Koramangala Post Office, Behind BDA Complex, 80 Feet Road, Koramangala 4th Block, Bengaluru 560034.
+            </p>
+<div class="flex items-center gap-space-xs text-label-sm font-label-sm mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary">two_wheeler</span>
+<span>Two-wheeler parking readily available in front.</span>
+</div>
+<div class="flex items-center gap-space-xs text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">directions_bus</span>
+<span>Nearest BMTC Stop: BDA Complex (150 meters).</span>
+</div>
+</div>
+<a class="flex items-center justify-center gap-space-xs w-full py-2.5 rounded bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md transition-colors" href="https://maps.google.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">navigation</span>
+<span>Open in Google Maps / Navigation</span>
+</a>
+</section>
+<!-- MODULE 2: Operating Schedule & Qualified Pharmacist Profile -->
+<section class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Operating Hours</h3>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary inline-block"></span>
+<span>Open Now</span>
+</span>
+</div>
+<!-- Day-by-Day Timings Table -->
+<div class="space-y-1.5 font-body-sm text-body-sm">
+<div class="flex justify-between py-1 bg-surface-container-low px-2 rounded font-semibold text-on-surface">
+<span>Monday (Today)</span>
+<span>09:00 AM – 08:30 PM</span>
+</div>
+<div class="flex justify-between py-1 px-2 text-on-surface-variant">
+<span>Tuesday</span>
+<span>09:00 AM – 08:30 PM</span>
+</div>
+<div class="flex justify-between py-1 px-2 text-on-surface-variant">
+<span>Wednesday</span>
+<span>09:00 AM – 08:30 PM</span>
+</div>
+<div class="flex justify-between py-1 px-2 text-on-surface-variant">
+<span>Thursday</span>
+<span>09:00 AM – 08:30 PM</span>
+</div>
+<div class="flex justify-between py-1 px-2 text-on-surface-variant">
+<span>Friday</span>
+<span>09:00 AM – 08:30 PM</span>
+</div>
+<div class="flex justify-between py-1 px-2 text-on-surface-variant">
+<span>Saturday</span>
+<span>09:00 AM – 08:30 PM</span>
+</div>
+<div class="flex justify-between py-1 px-2 text-on-surface-variant">
+<span>Sunday</span>
+<span>10:00 AM – 02:00 PM (Half Day)</span>
+</div>
+</div>
+<!-- Pharmacist on Duty Badge -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">badge</span>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface font-bold">Qualified Pharmacist Onsite</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                Pharmacist: <span class="font-semibold text-on-surface">Ramesh S. Rao, B.Pharm</span><br/>
+                Reg. No: <span class="font-semibold text-on-surface">KA-KSPC-88912</span> (Karnataka State Pharmacy Council)
+              </p>
+</div>
+</div>
+<!-- 24x7 Night Shift Alternate Referral -->
+<div class="p-space-sm rounded-lg bg-surface-container flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px] shrink-0 mt-0.5">nightlight</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+<span class="font-semibold text-tertiary">Need midnight emergency medicines?</span> This Kendra closes at 08:30 PM. Nearest 24/7 store is Apollo Pharmacy, 5th Block (0.5 km away).
+            </p>
+</div>
+</section>
+<!-- MODULE 3: Regulatory Compliance & Drug Inspection Ledger -->
+<section class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">verified_user</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Statutory Licensure Audit</h3>
+</div>
+<div class="flex flex-col gap-space-xs font-body-sm text-body-sm">
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Drug License Form 20/21:</span>
+<span class="font-semibold text-on-surface font-mono" id="license-number">KA-BLR-0412/2023</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Validity Expiry:</span>
+<span class="font-semibold text-secondary">31 Dec 2026 (Active)</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Last Physical Inspection:</span>
+<span class="font-semibold text-on-surface">14 days ago</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Supervising Inspector:</span>
+<span class="text-on-surface">Asst Drug Controller, Zone 4</span>
+</div>
+</div>
+<!-- Report Issue Trigger -->
+<button class="flex items-center justify-center gap-space-xs w-full py-2 rounded bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors" onclick="toggleModal(true)" type="button">
+<span class="material-symbols-outlined text-[16px] text-error">report_problem</span>
+<span>Flag Discrepancy or Closed Store</span>
+</button>
+</section>
+</aside>
+</div>
+<!-- Statutory Prescription Advisory Callout -->
+<section class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col sm:flex-row items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[22px]">prescriptions</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Schedule H / H1 Mandatory Prescription Law</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Pursuant to the Drugs and Cosmetics Rules, 1945, schedule formulations (including antibiotics, anti-hypertensives, and psychiatric medications) will not be dispensed at this pharmacy counter without a valid physical or digital prescription signed by a Registered Medical Practitioner (RMP). MediCompare does not reserve, courier, or transact medicines directly.
+        </p>
+</div>
+</section>
+</div>
+<!-- MODAL: Report Discrepancy or Outdated Information -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/50 backdrop-blur-xs hidden flex items-center justify-center p-space-md" id="report-modal">
+<div class="w-full max-w-lg bg-surface-container-lowest rounded-xl shadow-xl p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-error text-[24px]">flag</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Report Pharmacy Discrepancy</h3>
+</div>
+<button aria-label="Close modal" class="text-on-surface-variant hover:text-on-surface" onclick="toggleModal(false)" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Help keep civic drug accessibility accurate for fellow residents in Koramangala. Reports are investigated with the nodal coordinator within 12 hours.
+      </p>
+<form class="flex flex-col gap-space-sm" onsubmit="handleReportSubmit(event)">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-1">Issue Category</label>
+<select class="w-full bg-surface-container-low rounded p-2 text-on-surface font-body-md text-body-md focus:outline-none" id="report-category">
+<option>Store was physically closed during posted hours</option>
+<option>Medicine out of stock despite "In Stock" indicator</option>
+<option>Chemist charged higher than listed / DPCO price</option>
+<option>Listed telephone number unreachable / invalid</option>
+<option>Incorrect GPS location / landmark directions</option>
+</select>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-1">Details / Medicine Name (Optional)</label>
+<textarea class="w-full bg-surface-container-low rounded p-2 text-on-surface font-body-sm text-body-sm focus:outline-none placeholder:text-on-surface-variant/60" placeholder="Provide extra context (e.g. Paracetamol 650mg strip was priced at ₹25 instead of ₹11)..." rows="3"></textarea>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-space-md py-2 rounded bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md" onclick="toggleModal(false)" type="button">
+            Cancel
+          </button>
+<button class="px-space-md py-2 rounded bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md shadow-xs" type="submit">
+            Submit Report
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Inline Simulation & Interactive Logic -->
+<script>
+    // State management for QA bar simulation
+    function switchState(stateName) {
+      const btnVerified = document.getElementById('qa-btn-verified');
+      const btnPending = document.getElementById('qa-btn-pending');
+      const btnNoOffers = document.getElementById('qa-btn-no-offers');
+      const btnStale = document.getElementById('qa-btn-stale');
+      const btnNoPhone = document.getElementById('qa-btn-no-phone');
+
+      const allBtns = [btnVerified, btnPending, btnNoOffers, btnStale, btnNoPhone];
+      allBtns.forEach(btn => {
+        btn.classList.remove('bg-primary', 'text-on-primary', 'font-semibold');
+        btn.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+      });
+
+      // Target banners & containers
+      const staleBanner = document.getElementById('state-stale-banner');
+      const pendingBanner = document.getElementById('state-pending-banner');
+      const noOffersView = document.getElementById('state-no-offers-view');
+      const medList = document.getElementById('medicine-list');
+      const verificationBadge = document.getElementById('badge-verification');
+      const callChemistBtn = document.getElementById('btn-call-chemist');
+      const phoneDisabledBtn = document.getElementById('btn-phone-disabled');
+      const metaPhone = document.getElementById('disp-phone');
+      const metaDesk = document.getElementById('disp-desk');
+      const syncTime = document.getElementById('disp-sync-time');
+      const syncAgent = document.getElementById('disp-sync-agent');
+
+      // Default resets
+      staleBanner.classList.add('hidden');
+      pendingBanner.classList.add('hidden');
+      noOffersView.classList.add('hidden');
+      medList.classList.remove('hidden');
+      callChemistBtn.classList.remove('hidden');
+      phoneDisabledBtn.classList.add('hidden');
+      verificationBadge.innerHTML = '<span class="material-symbols-outlined text-[14px]">verified</span><span>Drug License KA-BLR-0412/2023 Verified</span>';
+      verificationBadge.className = 'inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container text-primary font-label-md text-label-md';
+      metaPhone.textContent = '+91 80 2552 4110';
+      metaDesk.textContent = 'Direct counter operator';
+      syncTime.textContent = '35 minutes ago';
+      syncAgent.textContent = 'By PMBI Zonal Officer';
+
+      if (stateName === 'verified') {
+        btnVerified.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+        btnVerified.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+      } else if (stateName === 'pending') {
+        btnPending.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+        btnPending.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        pendingBanner.classList.remove('hidden');
+        verificationBadge.innerHTML = '<span class="material-symbols-outlined text-[14px]">hourglass_empty</span><span>Form 20/21 Verification Under Review</span>';
+        verificationBadge.className = 'inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md';
+      } else if (stateName === 'no-offers') {
+        btnNoOffers.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+        btnNoOffers.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        medList.classList.add('hidden');
+        noOffersView.classList.remove('hidden');
+      } else if (stateName === 'stale') {
+        btnStale.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+        btnStale.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        staleBanner.classList.remove('hidden');
+        syncTime.textContent = '54 hours ago';
+        syncTime.classList.add('text-tertiary');
+        syncAgent.textContent = 'Outdated (>48h stale)';
+      } else if (stateName === 'no-phone') {
+        btnNoPhone.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+        btnNoPhone.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        callChemistBtn.classList.add('hidden');
+        phoneDisabledBtn.classList.remove('hidden');
+        metaPhone.textContent = 'Not Provided';
+        metaDesk.textContent = 'Walk-in inquiries only';
+      }
+    }
+
+    // Modal Control
+    function toggleModal(show) {
+      const modal = document.getElementById('report-modal');
+      if (show) {
+        modal.classList.remove('hidden');
+      } else {
+        modal.classList.add('hidden');
+      }
+    }
+
+    function handleReportSubmit(e) {
+      e.preventDefault();
+      alert('Thank you. Discrepancy report recorded for Koramangala Nodal Drug Inspector review.');
+      toggleModal(false);
+    }
+
+    // Category Filtering
+    function filterCategory(category, buttonElem) {
+      const items = document.querySelectorAll('.medicine-item');
+      const pills = document.querySelectorAll('.category-pill');
+
+      pills.forEach(p => {
+        p.classList.remove('bg-primary', 'text-on-primary', 'shadow-xs');
+        p.classList.add('bg-surface-container', 'text-on-surface-variant');
+      });
+
+      buttonElem.classList.remove('bg-surface-container', 'text-on-surface-variant');
+      buttonElem.classList.add('bg-primary', 'text-on-primary', 'shadow-xs');
+
+      items.forEach(item => {
+        if (category === 'all' || item.getAttribute('data-category') === category) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    // Live search inside inventory
+    function handleSearch() {
+      const query = document.getElementById('search-input').value.toLowerCase();
+      const items = document.querySelectorAll('.medicine-item');
+
+      items.forEach(item => {
+        const name = (item.getAttribute('data-name') || '').toLowerCase();
+        if (name.includes(query)) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    // Sorting functionality
+    function applySorting() {
+      const criteria = document.getElementById('sort-select').value;
+      const list = document.getElementById('medicine-list');
+      const items = Array.from(document.querySelectorAll('.medicine-item'));
+
+      items.sort((a, b) => {
+        if (criteria === 'price-asc') {
+          return parseFloat(a.dataset.price) - parseFloat(b.dataset.price);
+        } else if (criteria === 'savings') {
+          return parseFloat(b.dataset.savings) - parseFloat(a.dataset.savings);
+        } else if (criteria === 'alpha') {
+          return a.dataset.name.localeCompare(b.dataset.name);
+        }
+        return 0; // default order
+      });
+
+      items.forEach(item => list.appendChild(item));
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_-1px_4px_rgba(0,0,0,0.02)]"><div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl mb-space-xl"><div class="space-y-space-sm"><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[18px]">local_pharmacy</span></div><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">MediCompare</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Civic drug pricing intelligence and hyperlocal pharmacy inventory verification platform for India.</p><div class="flex items-center gap-space-xs pt-space-xs"><span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span><span class="font-label-sm text-label-sm text-secondary font-medium">CDSCO Registry Aligned</span></div></div><div class="space-y-space-sm"><h3 class="font-label-lg text-label-lg text-on-surface">Medicine Directory</h3><ul class="space-y-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface"><a data-path="generic-substitutes" href="#">Generic Salt Substitutes</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface"><a data-path="jan-aushadhi-stores" href="#">Jan Aushadhi Kendra Locator</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface"><a data-path="mrp-ceiling-tracker" href="#">DPCO MRP Ceiling Tracker</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface"><a data-path="chronic-care-savings" href="#">Chronic Care Price Comparison</a></li></ul></div><div class="space-y-space-sm"><h3 class="font-label-lg text-label-lg text-on-surface">Pharmacy Network</h3><ul class="space-y-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface"><a data-path="for-pharmacies" href="#">Chemist Onboarding Portal</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface"><a data-path="pos-inventory-sync" href="#">POS Inventory Integration</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface"><a data-path="retail-standards" href="#">Good Distribution Practices</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface"><a data-path="chemist-support" href="#">Chemist Partner Helpdesk</a></li></ul></div><div class="space-y-space-sm"><h3 class="font-label-lg text-label-lg text-on-surface">Bengaluru Coverage</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Active inventory mapping across Koramangala, HSR Layout, Indiranagar, Jayanagar, and Whitefield.</p><div class="p-space-sm rounded-lg bg-surface-container-low"><div class="flex items-center gap-space-xs mb-space-xs"><span class="material-symbols-outlined text-[16px] text-tertiary">shield_with_heart</span><span class="font-label-sm text-label-sm font-semibold text-tertiary">Schedule H Advisory</span></div><p class="font-label-sm text-label-sm text-on-surface-variant">Prescription drugs require physical verification by licensed pharmacists at collection.</p></div></div></div><div class="p-space-md rounded-xl bg-surface-container-low mb-space-lg"><div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm"><div class="flex items-start gap-space-sm"><span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">gavel</span><div><h4 class="font-label-md text-label-md text-on-surface font-semibold">Statutory CDSCO Regulatory Disclaimer</h4><p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs leading-relaxed">MediCompare operates strictly as an informational drug price comparison and availability directory pursuant to the Drugs and Cosmetics Act, 1940 and Medical Devices Rules. MediCompare is not a licensed online pharmacy and does not vend, dispense, or deliver scheduled pharmaceuticals. Drug dispensation is fulfilled directly by licensed chemist shops upon submission of a valid registered medical practitioner's prescription.</p></div></div></div></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-md"><div class="font-body-sm text-body-sm text-on-surface-variant">© 2025 MediCompare India Technologies Pvt. Ltd. All rights reserved.</div><div class="flex items-center gap-space-lg font-label-sm text-label-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" data-path="terms-of-use" href="#">Terms of Use</a><a class="hover:text-on-surface transition-colors" data-path="compliance" href="#">Drug Compliance</a></div></div></div></footer></body></html>

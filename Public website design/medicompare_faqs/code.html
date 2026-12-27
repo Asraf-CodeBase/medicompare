@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed": "#00210a", "on-primary-fixed-variant": "#005048", "secondary-fixed": "#95f8a7", "on-tertiary-container": "#ffd1b9", "surface-bright": "#f8f9ff", "on-secondary-fixed-variant": "#005323", "secondary-container": "#92f5a4", "primary-container": "#116b61", "surface-tint": "#0f6a60", "outline-variant": "#bec9c6", "surface-dim": "#d0dbed", "on-primary": "#ffffff", "on-tertiary": "#ffffff", "outline": "#6f7977", "on-error-container": "#93000a", "background": "#f8f9ff", "surface-container": "#e6eeff", "on-primary-fixed": "#00201c", "tertiary-fixed": "#ffdbca", "on-background": "#121c2a", "tertiary": "#783400", "primary-fixed": "#a3f1e4", "on-primary-container": "#9be8dc", "surface-variant": "#d9e3f6", "surface-container-highest": "#d9e3f6", "surface-container-lowest": "#ffffff", "inverse-primary": "#87d5c8", "tertiary-fixed-dim": "#ffb68e", "secondary-fixed-dim": "#79db8d", "tertiary-container": "#9d4600", "on-tertiary-fixed": "#331200", "primary": "#005149", "surface-container-high": "#dee9fc", "surface": "#f8f9ff", "error-container": "#ffdad6", "on-secondary-container": "#007233", "on-surface-variant": "#3f4947", "on-error": "#ffffff", "error": "#ba1a1a", "surface-container-low": "#eff4ff", "inverse-surface": "#27313f", "inverse-on-surface": "#eaf1ff", "primary-fixed-dim": "#87d5c8", "on-secondary": "#ffffff", "on-tertiary-fixed-variant": "#763300", "on-surface": "#121c2a", "secondary": "#006d30" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "margin-tablet": "1.5rem", "margin-desktop": "2.5rem", "margin": "1rem", "space-xs": "0.25rem", "space-md": "1rem", "gutter-desktop": "1.5rem", "gutter": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "space-xl": "2rem" }, "fontFamily": { "display-lg-mobile": [ "Manrope" ], "label-sm": [ "Inter" ], "display-lg": [ "Manrope" ], "headline-lg-mobile": [ "Manrope" ], "headline-sm": [ "Manrope" ], "label-md": [ "Inter" ], "price-hero": [ "Manrope" ], "price-table": [ "Manrope" ], "headline-lg": [ "Manrope" ], "body-lg": [ "Inter" ], "label-lg": [ "Inter" ], "body-md": [ "Inter" ], "headline-md": [ "Manrope" ], "body-sm": [ "Inter" ] }, "fontSize": { "display-lg-mobile": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "display-lg": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-lg-mobile": [ "22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-sm": [ "16px", { "lineHeight": "22px", "fontWeight": "600" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "price-hero": [ "28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "price-table": [ "18px", { "lineHeight": "22px", "fontWeight": "700" } ], "headline-lg": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "body-lg": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "label-lg": [ "14px", { "lineHeight": "20px", "fontWeight": "600" } ], "body-md": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-md": [ "20px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ] } } } };</script></head><body class="bg-surface text-on-surface font-body-md text-body-md"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest border-b border-outline-variant/30 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="medicompare-home" href="#"><img alt="MediCompare Logo Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1X48lXD5ZZA26PVWfXB_X6lv-uND38dsPTLWIOx1FpAaoqAYTkFGuhgn3b9WREW_b22JhfdJ2sJS3WL_vNWVKTCXRaP-fevm552UoA8v9X93ptf4AA5UWaOWCQf5dDnRY01bFUvoVn6Lk4AgFmW3q--9Fq4uzHvsNV0PTcNzpIRCf2rhABa7QKPh9Sn0nCGfLw1N1rdW1ktKL_J1kQb4-r8JCCIsne0vysJzwC8Tv71BA"/><span class="flex items-baseline"><span class="font-headline-md text-headline-md text-primary font-bold tracking-tight">Medi</span><span class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Compare</span></span></a><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-semibold rounded-lg shadow-sm"><a class="px-space-md py-space-sm rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="medicompare-home" href="#">Medicine Search</a><a class="px-space-md py-space-sm rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="nearby-pharmacies" href="#">Nearby Pharmacies</a><a class="px-space-md py-space-sm rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="medicompare-how-it-works" href="#">How It Works</a><a class="px-space-md py-space-sm rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="medicompare-faqs" href="#">FAQs</a><a class="px-space-md py-space-sm rounded-lg text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="for-pharmacies" href="#">For Pharmacies</a></nav></div><div class="flex items-center gap-space-md"><button class="hidden sm:flex items-center gap-space-xs px-space-md py-space-sm rounded-full bg-surface-container-low hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><span class="font-label-md text-label-md text-on-surface font-medium">Koramangala, Bengaluru 560034</span><span class="font-label-sm text-label-sm text-primary underline ml-space-xs">Edit</span></button><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors hidden md:inline-block" data-path="sign-in" href="#">Sign In</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><button aria-label="Open navigation menu" class="lg:hidden flex items-center justify-center p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-low" type="button"><span class="material-symbols-outlined text-[24px]">menu</span></button></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Utility Bar: Breadcrumbs & Civic Trust Banner -->
+<section class="w-full bg-surface-container-lowest shadow-sm">
+<div class="max-w-7xl mx-auto px-margin-desktop py-space-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<!-- Breadcrumb Navigation -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Home</span>
+</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Frequently Asked Questions</span>
+</nav>
+<!-- Civic Trust Badge -->
+<div class="inline-flex items-center gap-space-xs bg-surface-container-low px-space-md py-1 rounded-full">
+<span class="material-symbols-outlined text-[15px] text-secondary">verified_user</span>
+<span class="font-label-sm text-label-sm tracking-wide text-on-surface-variant font-semibold uppercase">CIVIC HEALTH TRANSPARENCY • CITIZEN HELP DESK</span>
+</div>
+</div>
+</section>
+<!-- Hero & Search Section -->
+<section class="w-full relative overflow-hidden bg-gradient-to-b from-surface-container-low via-surface-container-lowest to-surface py-space-xl">
+<!-- Ambient Civic Watermark (Clinical Backdrop) -->
+<div class="absolute -right-16 -top-16 w-96 h-96 rounded-full bg-primary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="absolute left-1/3 bottom-0 w-80 h-80 rounded-full bg-secondary-fixed/20 blur-2xl pointer-events-none"></div>
+<div class="max-w-5xl mx-auto px-margin-desktop relative z-10 flex flex-col items-center text-center">
+<!-- Badge Overline -->
+<div class="inline-flex items-center gap-space-xs bg-surface-container px-space-md py-1 rounded-full mb-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">help_center</span>
+<span class="font-label-md text-label-md text-primary font-semibold">Verified Consumer Guidance</span>
+</div>
+<!-- Main Headline -->
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight max-w-3xl mb-space-sm">
+        Frequently Asked Questions
+      </h1>
+<!-- Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed mb-space-xl">
+        Clear, honest answers about how MediCompare indexes medicine prices, verifies local pharmacy inventories, and protects patient privacy under Indian DPCO regulations.
+      </p>
+<!-- Accessible Interactive Search Container -->
+<div class="w-full max-w-3xl relative">
+<div class="relative flex items-center bg-surface-container-lowest rounded-xl shadow-md transition-all focus-within:shadow-xl focus-within:ring-2 focus-within:ring-primary focus-within:ring-offset-2">
+<label class="sr-only" for="faq-search">Search frequently asked questions</label>
+<span class="material-symbols-outlined absolute left-4 text-primary text-[24px] pointer-events-none">search</span>
+<input autocomplete="off" class="w-full h-14 pl-12 pr-32 bg-transparent text-on-surface placeholder:text-outline text-body-md font-body-md focus:outline-none rounded-xl" id="faq-search" placeholder="Search questions by keyword (e.g. pack size, stock, Jan Aushadhi)..." type="text"/>
+<!-- Shortcut Pill & Clear Button -->
+<div class="absolute right-3 flex items-center gap-space-xs">
+<button aria-label="Clear search input" class="hidden p-1 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" id="clear-search-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+<kbd class="hidden sm:inline-flex items-center px-2 py-1 rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm font-semibold shadow-inner">
+              /
+            </kbd>
+</div>
+</div>
+<!-- Quick Help Micro-Chips under Search -->
+<div class="flex flex-wrap items-center justify-center gap-space-xs mt-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Common searches:</span>
+<button class="quick-query font-label-sm text-label-sm bg-surface-container-lowest hover:bg-surface-container px-space-sm py-1 rounded-md text-primary font-medium transition-colors shadow-sm" data-term="Jan Aushadhi" type="button">
+            Jan Aushadhi
+          </button>
+<button class="quick-query font-label-sm text-label-sm bg-surface-container-lowest hover:bg-surface-container px-space-sm py-1 rounded-md text-primary font-medium transition-colors shadow-sm" data-term="stock" type="button">
+            Stock availability
+          </button>
+<button class="quick-query font-label-sm text-label-sm bg-surface-container-lowest hover:bg-surface-container px-space-sm py-1 rounded-md text-primary font-medium transition-colors shadow-sm" data-term="per-unit" type="button">
+            Pack size &amp; MRP
+          </button>
+<button class="quick-query font-label-sm text-label-sm bg-surface-container-lowest hover:bg-surface-container px-space-sm py-1 rounded-md text-primary font-medium transition-colors shadow-sm" data-term="license" type="button">
+            Chemist verification
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Filter Pill Navigation & Bulk Controls -->
+<section class="w-full bg-surface-container-lowest shadow-sm sticky top-16 z-30">
+<div class="max-w-7xl mx-auto px-margin-desktop py-space-sm flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-md">
+<!-- Horizontal Scrollable Tabs -->
+<div aria-label="FAQ Categories" class="flex items-center gap-space-xs overflow-x-auto pb-1 md:pb-0 scrollbar-none" role="tablist">
+<button aria-selected="true" class="category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-primary-container text-on-primary shadow-sm" data-category="all" id="tab-all" role="tab">
+          All Questions <span class="ml-1 opacity-80">(14)</span>
+</button>
+<button aria-selected="false" class="category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-category="searching" id="tab-search" role="tab">
+          Searching medicines <span class="ml-1 opacity-70">(3)</span>
+</button>
+<button aria-selected="false" class="category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-category="pricing" id="tab-pricing" role="tab">
+          Comparing prices <span class="ml-1 opacity-70">(3)</span>
+</button>
+<button aria-selected="false" class="category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-category="stock" id="tab-stock" role="tab">
+          Stock availability <span class="ml-1 opacity-70">(2)</span>
+</button>
+<button aria-selected="false" class="category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-category="nearby" id="tab-nearby" role="tab">
+          Nearby pharmacies <span class="ml-1 opacity-70">(2)</span>
+</button>
+<button aria-selected="false" class="category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-category="partners" id="tab-partners" role="tab">
+          Pharmacy partners <span class="ml-1 opacity-70">(2)</span>
+</button>
+<button aria-selected="false" class="category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container" data-category="privacy" id="tab-privacy" role="tab">
+          Privacy &amp; security <span class="ml-1 opacity-70">(2)</span>
+</button>
+</div>
+<!-- Quick Expand / Collapse Controls & Count Info -->
+<div class="flex items-center justify-between md:justify-end gap-space-sm shrink-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium" id="results-count">
+          Showing 14 FAQs
+        </span>
+<button class="inline-flex items-center gap-1 px-space-sm py-1 rounded-lg text-primary font-label-md text-label-md font-semibold hover:bg-surface-container-low transition-colors" id="toggle-all-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">unfold_more</span>
+<span id="toggle-all-label">Expand All</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Main FAQ Listing Body -->
+<main class="w-full max-w-5xl mx-auto px-margin-desktop py-space-xl">
+<!-- Empty State View (Triggered on 0 matches) -->
+<div class="hidden flex-col items-center justify-center text-center p-space-xl bg-surface-container-lowest rounded-xl shadow-sm my-space-md" id="faq-empty-state">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center text-primary mb-space-md">
+<span class="material-symbols-outlined text-[32px]">find_in_page</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold mb-space-xs">
+        No questions found matching your search
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mb-space-lg leading-relaxed">
+        Try checking your spelling, using broader queries like “stock”, “generic”, or “Jan Aushadhi”, or reset filters to browse by category.
+      </p>
+<button class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-lg shadow hover:bg-primary transition-all focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" id="reset-search-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+<span>Reset Search &amp; Show All Questions</span>
+</button>
+</div>
+<!-- Accordion Cards Container -->
+<div class="flex flex-col gap-space-md" id="faq-list">
+<!-- ================= SECTION 1: SEARCHING MEDICINES ================= -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="searching">
+<div class="group-header flex items-center gap-space-xs pt-space-md pb-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">manage_search</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Searching for Medicines</h2>
+<span class="text-on-surface-variant text-label-sm font-label-sm ml-auto">3 queries</span>
+</div>
+<!-- Question 1 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="searching">
+<h3>
+<button aria-controls="faq-ans-1" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-1" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                How do I search for a medicine?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-1" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-1" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                Type either the brand name (e.g., <strong class="text-on-surface font-semibold">Dolo 650</strong>, <strong class="text-on-surface font-semibold">Calpol 500</strong>) or the generic active chemical salt (e.g., <strong class="text-on-surface font-semibold">Paracetamol 650mg</strong>) in the search bar.
+              </p>
+<p>
+                You can specify your 6-digit PIN code or neighborhood to locate nearby licensed counters with matching stock reports and transparent per-tablet pricing.
+              </p>
+<div class="inline-flex items-center gap-space-xs bg-surface-container-low p-space-sm rounded-lg text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">lightbulb</span>
+<span>Pro-tip: Searching by generic chemical composition reveals identical branded drugs with up to 70% price variances.</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Question 2 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="searching">
+<h3>
+<button aria-controls="faq-ans-2" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-2" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                Why do strength and pack size matter?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-2" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-2" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                Medicines with the same chemical name can come in different dosages (such as 500mg vs 650mg) and packaging formats (strips of 10 vs 15 tablets, syrups, or sustained-release SR formulations).
+              </p>
+<p>
+                MediCompare normalizes pricing to a per-unit metric (e.g., <strong class="text-on-surface font-semibold">₹/tablet</strong> or <strong class="text-on-surface font-semibold">₹/ml</strong>) so you compare exact equivalents without misleading packaging distortions.
+              </p>
+</div>
+</div>
+</article>
+<!-- Question 3 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="searching">
+<h3>
+<button aria-controls="faq-ans-3" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-3" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                Can I search for government Jan Aushadhi generic alternatives?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-3" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-3" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                Yes. Every medicine search automatically pairs prescribed branded formulations with bioequivalent <strong class="text-on-surface font-semibold">Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)</strong> alternatives whenever standardized pharmacopoeial matches exist.
+              </p>
+<p>
+                We highlight potential out-of-pocket savings—frequently between 50% to 85% compared to commercial branded equivalents—along with nearby registered Jan Aushadhi Kendras that stock them.
+              </p>
+</div>
+</div>
+</article>
+</div>
+<!-- ================= SECTION 2: COMPARING PRICES ================= -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="pricing">
+<div class="group-header flex items-center gap-space-xs pt-space-md pb-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">currency_rupee</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Comparing Prices</h2>
+<span class="text-on-surface-variant text-label-sm font-label-sm ml-auto">3 queries</span>
+</div>
+<!-- Question 4 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="pricing">
+<h3>
+<button aria-controls="faq-ans-4" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-4" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                Why can prices differ between pharmacies for the exact same medicine?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-4" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-4" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                Retail pharmacy prices can vary due to differing manufacturer MRPs, retailer trade discounts (typically 10%–20% off branded drugs passed on directly by volume chemists), and whether the counter is a subsidized government Jan Aushadhi Kendra offering unbranded generic formulations.
+              </p>
+<p>
+                All maximum retail prices listed on MediCompare are strictly capped by the <strong class="text-on-surface font-semibold">National Pharmaceutical Pricing Authority (NPPA)</strong> under Drugs (Prices Control) Order (DPCO) ceiling regulations.
+              </p>
+</div>
+</div>
+</article>
+<!-- Question 5 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="pricing">
+<h3>
+<button aria-controls="faq-ans-5" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-5" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                How recent is the displayed price?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-5" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-5" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                Every listed price features a transparent timestamp indicating when it was last audited—e.g., <span class="bg-surface-container px-2 py-0.5 rounded font-label-md text-label-md text-on-surface font-medium">“Updated 45 mins ago via Chemist POS”</span> or <span class="bg-surface-container px-2 py-0.5 rounded font-label-md text-label-md text-on-surface font-medium">“Verified today morning”</span>.
+              </p>
+<p>
+                Prices are cross-checked regularly against point-of-sale inventory feeds, weekly batch changes, and NPPA national ceiling revisions.
+              </p>
+</div>
+</div>
+</article>
+<!-- Additional pricing transparency question -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="pricing">
+<h3>
+<button aria-controls="faq-ans-pricing-3" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-pricing-3" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                Are there hidden platform charges or referral commissions added to medicine costs?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-pricing-3" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-pricing-3" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                No. MediCompare is an informational civic public good. We charge zero convenience fees, zero booking markups, and zero referral commissions.
+              </p>
+<p>
+                The price you inspect on the platform is the exact OTC rate you pay directly to the licensed chemist counter at pickup.
+              </p>
+</div>
+</div>
+</article>
+</div>
+<!-- ================= SECTION 3: UNDERSTANDING STOCK AVAILABILITY ================= -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="stock">
+<div class="group-header flex items-center gap-space-xs pt-space-md pb-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">inventory_2</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Understanding Stock Availability</h2>
+<span class="text-on-surface-variant text-label-sm font-label-sm ml-auto">2 queries</span>
+</div>
+<!-- Question 6 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="stock">
+<h3>
+<button aria-controls="faq-ans-6" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-6" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                Does a listed pharmacy definitely have the medicine in stock?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-6" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-6" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                No system can guarantee physical counter stock in real time without human confirmation. Retail shelves move rapidly during peak evening hospital dispensary hours.
+              </p>
+<p>
+                MediCompare highlights <strong class="text-on-surface font-semibold">“Reported In Stock”</strong> alongside the exact verification timestamp, but we explicitly advise patients and caregivers to call the pharmacist prior to traveling for emergency or chronic life-saving formulations.
+              </p>
+</div>
+</div>
+</article>
+<!-- Question 7 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="stock">
+<h3>
+<button aria-controls="faq-ans-7" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-7" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                How can I confirm availability before visiting?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-7" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-7" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                Use the direct, one-tap <strong class="text-on-surface font-semibold">“Call Chemist”</strong> button available on every pharmacy profile card.
+              </p>
+<p>
+                Chemist telephone numbers are displayed only when verified against State Drug Control Administration retail licensing records, ensuring you are speaking directly to a certified registered pharmacist.
+              </p>
+</div>
+</div>
+</article>
+</div>
+<!-- ================= SECTION 4: FINDING NEARBY PHARMACIES ================= -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="nearby">
+<div class="group-header flex items-center gap-space-xs pt-space-md pb-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">near_me</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Finding Nearby Pharmacies</h2>
+<span class="text-on-surface-variant text-label-sm font-label-sm ml-auto">2 queries</span>
+</div>
+<!-- Question 8 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="nearby">
+<h3>
+<button aria-controls="faq-ans-8" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-8" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                How does nearby pharmacy discovery work?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-8" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-8" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                We calculate radial distances based on the PIN code, locality, or optional browser GPS coordinates you provide.
+              </p>
+<p>
+                Results clearly distinguish between independent licensed chemists, retail pharmacy chains (e.g. Apollo, MedPlus), and subsidized Pradhan Mantri Jan Aushadhi Kendras within walking or driving radius.
+              </p>
+</div>
+</div>
+</article>
+<!-- Question 9 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="nearby">
+<h3>
+<button aria-controls="faq-ans-9" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-9" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                Do I need to enable GPS to find pharmacies?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-9" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-9" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                No. Geolocation permission is completely optional. You can enter any 6-digit Indian postal PIN code (e.g., <strong class="text-on-surface font-semibold">560034</strong>) or neighborhood name manually.
+              </p>
+<p>
+                We value your civil right to privacy; you will never be blocked or forced into enabling device GPS location services to view chemist listings.
+              </p>
+</div>
+</div>
+</article>
+</div>
+<!-- ================= SECTION 5: PHARMACY PARTNERS ================= -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="partners">
+<div class="group-header flex items-center gap-space-xs pt-space-md pb-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">storefront</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Pharmacy Partners</h2>
+<span class="text-on-surface-variant text-label-sm font-label-sm ml-auto">2 queries</span>
+</div>
+<!-- Question 10 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="partners">
+<h3>
+<button aria-controls="faq-ans-10" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-10" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                How can a pharmacy join MediCompare?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-10" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-10" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                Licensed retail chemists and PMBJP coordinators can register for free through our Chemist Onboarding Portal. Pharmacies must submit a valid <strong class="text-on-surface font-semibold">Form 20</strong> or <strong class="text-on-surface font-semibold">Form 21 retail drug license</strong> issued by their State Drug Control Administration.
+              </p>
+<p>
+                Listing on MediCompare is completely free; we charge zero commission and sell zero priority rankings. Chemists gain neighborhood visibility while helping patients find life-saving drugs faster.
+              </p>
+</div>
+</div>
+</article>
+<!-- Question 11 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="partners">
+<h3>
+<button aria-controls="faq-ans-11" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-11" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                How do I report incorrect pricing or outdated information?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-11" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-11" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                Every medicine row and pharmacy card features a <strong class="text-on-surface font-semibold">“Report Discrepancy”</strong> flag link.
+              </p>
+<p>
+                Citizens, hospital caregivers, and licensed pharmacists can flag outdated prices, changed operating hours, or out-of-stock items. Reports are reviewed by our civic verification desk within 24 to 48 hours.
+              </p>
+</div>
+</div>
+</article>
+</div>
+<!-- ================= SECTION 6: PRIVACY & ACCOUNT SECURITY ================= -->
+<div class="faq-group flex flex-col gap-space-sm" data-category-group="privacy">
+<div class="group-header flex items-center gap-space-xs pt-space-md pb-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">security</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Privacy &amp; Account Security</h2>
+<span class="text-on-surface-variant text-label-sm font-label-sm ml-auto">3 queries</span>
+</div>
+<!-- Question 12 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="privacy">
+<h3>
+<button aria-controls="faq-ans-12" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-12" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                Do I need an account to search or compare prices?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-12" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-12" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                No. MediCompare is an open public health directory. You can search medicines, compare prices across pharmacies, inspect Jan Aushadhi alternatives, and check operating hours without creating an account or logging in.
+              </p>
+<p>
+                Account creation is optional and reserved solely for pharmacists managing licensed counter profiles or citizens saving local bookmark lists.
+              </p>
+</div>
+</div>
+</article>
+<!-- Question 13 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="privacy">
+<h3>
+<button aria-controls="faq-ans-13" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-13" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                How is my location and medical search data used?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-13" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-13" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                We do not sell, track, or commercialize your search history. We comply with Indian Digital Personal Data Protection (DPDP) Act standards.
+              </p>
+<p>
+                Location data entered via PIN code or optional GPS is used strictly in-session to calculate physical store distance and is never stored on our permanent databases or mapped to ad targeting profiles.
+              </p>
+</div>
+</div>
+</article>
+<!-- Question 14 -->
+<article class="faq-item bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden transition-all duration-200" data-category="privacy">
+<h3>
+<button aria-controls="faq-ans-14" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left p-space-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl transition-colors hover:bg-surface-container-low" id="faq-btn-14" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold pr-space-md">
+                Does MediCompare sell or deliver prescription medicines?
+              </span>
+<span class="faq-indicator w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 transition-transform duration-200">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</span>
+</button>
+</h3>
+<div aria-labelledby="faq-btn-14" class="faq-content hidden px-space-lg pb-space-lg pt-0 text-on-surface-variant font-body-md text-body-md leading-relaxed" id="faq-ans-14" role="region">
+<div class="pt-space-xs pl-space-xs flex flex-col gap-space-sm">
+<p>
+                No. MediCompare does not operate as an online pharmacy, warehouse pharmaceuticals, or deliver Schedule H drugs.
+              </p>
+<p>
+                We are strictly a civic price transparency and discovery directory. Dispensation of medicines occurs physically across verified chemist counters upon presenting a certified doctor’s prescription, conforming strictly to the Indian Drugs and Cosmetics Act.
+              </p>
+</div>
+</div>
+</article>
+</div>
+</div>
+<!-- Regulatory Advisory Banner -->
+<div class="mt-space-xl p-space-md rounded-xl bg-surface-container-low flex items-start gap-space-md shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px] shrink-0 mt-0.5">policy</span>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">NPPA &amp; DPCO Statutory Regulatory Compliance</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          MediCompare indexes publicly notified National Pharmaceutical Pricing Authority (NPPA) ceiling prices, State Drug Control registries, and verified chemist point-of-sale data feeds. Medicine availability indicators are advisory. Always consult a qualified medical practitioner before substituting or altering prescribed dosage regimens.
+        </p>
+</div>
+</div>
+</main>
+<!-- Citizen Support & Grievance Contact Section -->
+<section class="w-full bg-surface-container-low py-space-xl mt-space-lg">
+<div class="max-w-5xl mx-auto px-margin-desktop">
+<div class="bg-surface-container-lowest rounded-xl p-space-xl shadow-md flex flex-col lg:flex-row items-stretch justify-between gap-space-xl">
+<!-- Support Details Left Column -->
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="inline-flex items-center gap-space-xs bg-surface-container px-space-md py-1 rounded-full mb-space-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">support_agent</span>
+<span class="font-label-sm text-label-sm font-semibold uppercase">Citizen Assistance Desk</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-xs">
+              Still have questions or need assistance?
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-space-lg">
+              Our dedicated civic verification team is available to assist citizens, caregivers, and licensed community pharmacists.
+            </p>
+<div class="space-y-space-md">
+<!-- Channel 1: Phone -->
+<div class="flex items-start gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">call</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-semibold">Helplines &amp; Support Desks</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="font-medium text-on-surface">1800-180-8080</span> (PMBJP National Helpline)<br/>
+<span class="font-medium text-on-surface">080-4921-8200</span> (MediCompare Grievance Cell)
+                  </div>
+</div>
+</div>
+<!-- Channel 2: Email -->
+<div class="flex items-start gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-semibold">Direct Email Inquiries</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+<a class="text-primary hover:underline font-medium" href="mailto:support@medicompare.in">support@medicompare.in</a> •
+                    <a class="text-primary hover:underline font-medium" href="mailto:grievance@medicompare.in">grievance@medicompare.in</a>
+</div>
+</div>
+</div>
+<!-- Turnaround -->
+<div class="flex items-center gap-space-xs pt-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">schedule</span>
+<span>Typical response window: Within 24–48 business hours</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Form / Action Card Right Column -->
+<div class="lg:w-96 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-inner">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-space-xs">Submit Citizen Inquiry</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+              Submit price audit discrepancies, licensing updates, or general feedback directly to our editorial team.
+            </p>
+<div class="space-y-space-sm mb-space-md">
+<div>
+<label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1" for="grievance-type">Inquiry Type</label>
+<select class="w-full h-10 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="grievance-type">
+<option>Price Discrepancy Report</option>
+<option>Pharmacy Licensing Update</option>
+<option>Jan Aushadhi Generic Listing Query</option>
+<option>Website Accessibility / General Query</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm font-semibold text-on-surface mb-1" for="grievance-contact">Email or Mobile Number</label>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="grievance-contact" placeholder="name@example.com or 10-digit mobile" type="text"/>
+</div>
+</div>
+</div>
+<button class="w-full h-11 bg-primary text-on-primary font-label-lg text-label-lg font-semibold rounded-lg shadow hover:bg-primary-container transition-all flex items-center justify-center gap-space-xs focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" id="submit-grievance-btn" type="button">
+<span>Submit Citizen Grievance</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('faq-search');
+      const clearSearchBtn = document.getElementById('clear-search-btn');
+      const resetSearchBtn = document.getElementById('reset-search-btn');
+      const categoryTabs = document.querySelectorAll('.category-tab');
+      const faqItems = document.querySelectorAll('.faq-item');
+      const faqGroups = document.querySelectorAll('.faq-group');
+      const emptyState = document.getElementById('faq-empty-state');
+      const resultsCountEl = document.getElementById('results-count');
+      const toggleAllBtn = document.getElementById('toggle-all-btn');
+      const toggleAllLabel = document.getElementById('toggle-all-label');
+      const quickQueries = document.querySelectorAll('.quick-query');
+      const grievanceBtn = document.getElementById('submit-grievance-btn');
+
+      let currentCategory = 'all';
+      let currentQuery = '';
+      let isAllExpanded = false;
+
+      // Accordion Single Expand / Collapse
+      faqItems.forEach((item) => {
+        const trigger = item.querySelector('.faq-trigger');
+        const content = item.querySelector('.faq-content');
+        const indicator = item.querySelector('.faq-indicator');
+        const icon = indicator ? indicator.querySelector('.material-symbols-outlined') : null;
+
+        trigger.addEventListener('click', () => {
+          const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          const nextState = !isExpanded;
+
+          trigger.setAttribute('aria-expanded', String(nextState));
+          if (nextState) {
+            content.classList.remove('hidden');
+            if (icon) icon.textContent = 'remove';
+            if (indicator) indicator.classList.add('bg-primary-fixed', 'text-on-primary-fixed');
+          } else {
+            content.classList.add('hidden');
+            if (icon) icon.textContent = 'add';
+            if (indicator) indicator.classList.remove('bg-primary-fixed', 'text-on-primary-fixed');
+          }
+        });
+      });
+
+      // Keyboard Shortcut '/' to focus search
+      document.addEventListener('keydown', (e) => {
+        if (e.key === '/' && document.activeElement !== searchInput && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+          e.preventDefault();
+          searchInput.focus();
+        }
+      });
+
+      // Unified Filter Engine
+      function runFilter() {
+        const query = currentQuery.trim().toLowerCase();
+        let visibleCount = 0;
+
+        faqItems.forEach((item) => {
+          const category = item.getAttribute('data-category');
+          const trigger = item.querySelector('.faq-trigger');
+          const content = item.querySelector('.faq-content');
+          const questionText = trigger ? trigger.innerText.toLowerCase() : '';
+          const answerText = content ? content.innerText.toLowerCase() : '';
+
+          const matchesCategory = (currentCategory === 'all' || category === currentCategory);
+          const matchesQuery = (!query || questionText.includes(query) || answerText.includes(query));
+
+          if (matchesCategory && matchesQuery) {
+            item.classList.remove('hidden');
+            visibleCount++;
+            // If active query, expand matching items for immediate readability
+            if (query.length > 1) {
+              trigger.setAttribute('aria-expanded', 'true');
+              content.classList.remove('hidden');
+              const indicator = item.querySelector('.faq-indicator');
+              const icon = indicator ? indicator.querySelector('.material-symbols-outlined') : null;
+              if (icon) icon.textContent = 'remove';
+            }
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+
+        // Hide empty groups when category is 'all' or filtered
+        faqGroups.forEach((group) => {
+          const groupCategory = group.getAttribute('data-category-group');
+          const groupItems = group.querySelectorAll('.faq-item:not(.hidden)');
+          if (groupItems.length === 0) {
+            group.classList.add('hidden');
+          } else {
+            group.classList.remove('hidden');
+          }
+        });
+
+        // Toggle Empty State Card
+        if (visibleCount === 0) {
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+        } else {
+          emptyState.classList.add('hidden');
+          emptyState.classList.remove('flex');
+        }
+
+        // Update Counter
+        resultsCountEl.textContent = `Showing ${visibleCount} FAQ${visibleCount === 1 ? '' : 's'}`;
+
+        // Toggle Clear Icon Visibility
+        if (query.length > 0) {
+          clearSearchBtn.classList.remove('hidden');
+        } else {
+          clearSearchBtn.classList.add('hidden');
+        }
+      }
+
+      // Input Search Listener
+      searchInput.addEventListener('input', (e) => {
+        currentQuery = e.target.value;
+        runFilter();
+      });
+
+      // Clear Search Button
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        currentQuery = '';
+        searchInput.focus();
+        runFilter();
+      });
+
+      // Reset Search State
+      resetSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        currentQuery = '';
+        currentCategory = 'all';
+        categoryTabs.forEach(tab => {
+          const isAll = tab.getAttribute('data-category') === 'all';
+          tab.setAttribute('aria-selected', String(isAll));
+          tab.className = isAll
+            ? 'category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-primary-container text-on-primary shadow-sm'
+            : 'category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container';
+        });
+        runFilter();
+      });
+
+      // Quick Queries Micro-Chips
+      quickQueries.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const term = btn.getAttribute('data-term');
+          searchInput.value = term;
+          currentQuery = term;
+          searchInput.focus();
+          runFilter();
+        });
+      });
+
+      // Tab Switching
+      categoryTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          categoryTabs.forEach((t) => {
+            t.setAttribute('aria-selected', 'false');
+            t.className = 'category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container';
+          });
+
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'category-tab px-space-md py-space-xs rounded-full font-label-md text-label-md font-semibold whitespace-nowrap transition-all bg-primary-container text-on-primary shadow-sm';
+
+          currentCategory = tab.getAttribute('data-category');
+          runFilter();
+        });
+      });
+
+      // Expand All / Collapse All Toggle
+      toggleAllBtn.addEventListener('click', () => {
+        isAllExpanded = !isAllExpanded;
+        toggleAllLabel.textContent = isAllExpanded ? 'Collapse All' : 'Expand All';
+        toggleAllBtn.querySelector('.material-symbols-outlined').textContent = isAllExpanded ? 'unfold_less' : 'unfold_more';
+
+        faqItems.forEach((item) => {
+          if (!item.classList.contains('hidden')) {
+            const trigger = item.querySelector('.faq-trigger');
+            const content = item.querySelector('.faq-content');
+            const indicator = item.querySelector('.faq-indicator');
+            const icon = indicator ? indicator.querySelector('.material-symbols-outlined') : null;
+
+            trigger.setAttribute('aria-expanded', String(isAllExpanded));
+            if (isAllExpanded) {
+              content.classList.remove('hidden');
+              if (icon) icon.textContent = 'remove';
+              if (indicator) indicator.classList.add('bg-primary-fixed', 'text-on-primary-fixed');
+            } else {
+              content.classList.add('hidden');
+              if (icon) icon.textContent = 'add';
+              if (indicator) indicator.classList.remove('bg-primary-fixed', 'text-on-primary-fixed');
+            }
+          }
+        });
+      });
+
+      // Grievance Form Feedback
+      if (grievanceBtn) {
+        grievanceBtn.addEventListener('click', () => {
+          const contact = document.getElementById('grievance-contact').value.trim();
+          if (!contact) {
+            alert('Please enter an email or mobile number so our verification desk can follow up.');
+            return;
+          }
+          grievanceBtn.disabled = true;
+          grievanceBtn.innerHTML = `
+            <span class="material-symbols-outlined text-[18px] animate-spin">refresh</span>
+            <span>Submitting Ticket...</span>
+          `;
+          setTimeout(() => {
+            grievanceBtn.className = 'w-full h-11 bg-secondary text-on-secondary font-label-lg text-label-lg font-semibold rounded-lg shadow flex items-center justify-center gap-space-xs';
+            grievanceBtn.innerHTML = `
+              <span class="material-symbols-outlined text-[18px]">task_alt</span>
+              <span>Ticket Registered (Ref: #MC-2025-08)</span>
+            `;
+          }, 900);
+        });
+      }
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-low border-t border-outline-variant/30 py-space-xl"><div class="max-w-7xl mx-auto px-margin-desktop"><div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-desktop mb-space-xl"><div class="md:col-span-5 flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary font-bold">Medi</span><span class="font-headline-sm text-headline-sm text-on-surface font-bold">Compare</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-md leading-relaxed">MediCompare is an informational price discovery directory. We do not sell pharmaceuticals directly or replace certified medical advice.</p><div class="flex items-center gap-space-xs text-on-surface-variant pt-space-xs"><span class="material-symbols-outlined text-[16px] text-secondary">verified</span><span class="font-label-sm text-label-sm">Compliant with Indian Drugs &amp; Cosmetics Act guidelines for health directories</span></div></div><div class="md:col-span-4"><h4 class="font-label-lg text-label-lg text-on-surface font-semibold mb-space-md">Quick Directory</h4><div class="grid grid-cols-2 gap-space-sm"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="medicompare-about-us" href="#">About Us</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="medicompare-faqs" href="#">FAQs</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="contact" href="#">Contact</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="terms-of-service" href="#">Terms of Service</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="feedback" href="#">Feedback</a></div></div><div class="md:col-span-3 flex flex-col gap-space-sm"><h4 class="font-label-lg text-label-lg text-on-surface font-semibold mb-space-xs">Chemist Network</h4><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Are you a licensed chemist? Partner with MediCompare to list inventory and serve neighborhood patients.</p><a class="inline-flex items-center gap-space-xs font-label-md text-label-md text-primary font-semibold hover:underline mt-space-xs" data-path="for-pharmacies" href="#"><span>Register Pharmacy Partner</span><span class="material-symbols-outlined text-[14px]">arrow_forward</span></a></div></div><div class="pt-space-md border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-space-sm"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 MediCompare India. All rights reserved.</p><div class="flex items-center gap-space-lg text-on-surface-variant font-label-sm text-label-sm"><span>National Health Stack Ready</span><span>Govt. Verified Chemist Database</span></div></div></div></footer></body></html>

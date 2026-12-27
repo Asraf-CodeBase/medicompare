@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>MediCompare - Verified Medicine Prices &amp; Pharmacy Availability</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-fixed-dim":"#ffb68e","primary-fixed":"#a3f1e4","inverse-on-surface":"#eaf1ff","on-tertiary-fixed":"#331200","outline-variant":"#bec9c6","surface-container-highest":"#d9e3f6","secondary-fixed":"#95f8a7","tertiary-container":"#9d4600","tertiary-fixed":"#ffdbca","tertiary":"#783400","surface-container":"#e6eeff","surface-tint":"#0f6a60","secondary":"#006d30","secondary-fixed-dim":"#79db8d","on-primary":"#ffffff","on-primary-fixed-variant":"#005048","error-container":"#ffdad6","surface-bright":"#f8f9ff","primary":"#005149","on-secondary-container":"#007233","on-surface-variant":"#3f4947","background":"#f8f9ff","error":"#ba1a1a","on-secondary":"#ffffff","surface-container-high":"#dee9fc","secondary-container":"#92f5a4","inverse-primary":"#87d5c8","on-background":"#121c2a","outline":"#6f7977","on-secondary-fixed":"#00210a","on-tertiary":"#ffffff","on-error":"#ffffff","inverse-surface":"#27313f","primary-container":"#116b61","on-tertiary-fixed-variant":"#763300","on-surface":"#121c2a","surface-container-lowest":"#ffffff","on-secondary-fixed-variant":"#005323","surface-dim":"#d0dbed","surface-container-low":"#eff4ff","surface-variant":"#d9e3f6","primary-fixed-dim":"#87d5c8","surface":"#f8f9ff","on-error-container":"#93000a","on-tertiary-container":"#ffd1b9","on-primary-container":"#9be8dc","on-primary-fixed":"#00201c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"gutter-desktop":"1.5rem","space-md":"1rem","space-xl":"2rem","space-xs":"0.25rem","space-lg":"1.5rem","margin-desktop":"2.5rem","space-sm":"0.5rem","margin-tablet":"1.5rem","margin":"1rem","gutter":"1rem"},"fontFamily":{"headline-lg":["Manrope"],"price-hero":["Manrope"],"label-lg":["Inter"],"label-sm":["Inter"],"display-lg-mobile":["Manrope"],"label-md":["Inter"],"display-lg":["Manrope"],"body-sm":["Inter"],"price-table":["Manrope"],"body-md":["Inter"],"body-lg":["Inter"],"headline-lg-mobile":["Manrope"],"headline-sm":["Manrope"],"headline-md":["Manrope"]},"fontSize":{"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"price-hero":["28px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"800"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"display-lg-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"600"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"price-table":["18px",{"lineHeight":"22px","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"26px","letterSpacing":"-0.005em","fontWeight":"600"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-xs text-primary" data-path="medicine-search" href="#"><span class="material-symbols-outlined text-[28px] text-primary">local_pharmacy</span><span class="font-headline-md text-headline-md text-primary tracking-tight">MediCompare</span></a><div class="hidden xl:flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-xl text-primary"><span class="material-symbols-outlined text-[18px] text-primary">location_on</span><span class="font-label-md text-label-md text-primary">Koramangala, Bengaluru 560034</span><button aria-label="Change locality" class="font-label-sm text-label-sm text-outline hover:text-on-surface ml-space-xs underline" type="button">Change</button></div></div><nav class="hidden lg:flex items-center gap-space-md" data-active-classes="bg-primary-container text-on-primary font-label-lg rounded-xl px-space-sm py-1"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="medicine-search" href="#">Medicine Search</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="nearby-pharmacies" href="#">Nearby Pharmacies</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="how-it-works" href="#">How It Works</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="faqs" href="#">FAQs</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="about-us" href="#">About Us</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="contact-and-feedback" href="#">Contact &amp; Feedback</a></nav><div class="flex items-center gap-space-sm"><div class="flex xl:hidden items-center text-primary bg-surface-container-low px-space-xs py-1 rounded-xl"><span class="material-symbols-outlined text-[18px] text-primary">location_on</span><span class="font-label-sm text-label-sm text-primary hidden sm:inline">Koramangala</span></div><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-space-sm py-1" data-path="sign-in" href="#">Sign In</a><a class="inline-flex items-center justify-center" data-path="sign-in" href="#"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></a></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-16rem)]"><div class="flex flex-col w-full">
+<!-- Toast Notification for Copy Permalinks -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-16 opacity-0 transition-all duration-200 pointer-events-none bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-xl shadow-lg flex items-center gap-space-xs font-label-md text-label-md" id="copy-toast">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">check_circle</span>
+<span>Section link copied to clipboard</span>
+</div>
+<div class="max-w-[1200px] w-full mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-lg flex flex-col gap-space-lg">
+<!-- 1. Breadcrumbs -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<a class="hover:text-primary transition-colors flex items-center gap-1" data-path="home" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Home</span>
+</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="text-outline">Legal &amp; Policies</span>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="text-primary font-semibold" id="breadcrumb-current">Privacy Policy</span>
+</nav>
+<!-- 2. Header, Legal Governance Metadata & Tabbed Mode Switcher -->
+<header class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="inline-flex items-center gap-1.5 bg-primary/10 text-primary px-space-sm py-1 rounded-xl font-label-sm text-label-sm font-semibold tracking-wide uppercase">
+<span class="material-symbols-outlined text-[15px]">verified_user</span>
+<span>Statutory Citizen Transparency &amp; Governance</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">DPDP Act (2023) Alignment Baseline</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight" id="page-hero-title">
+            MediCompare Privacy Policy
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 max-w-2xl">
+            Statutory framework detailing civic search neutrality, non-retention of diagnostic data, and citizen privacy entitlements across India.
+          </p>
+</div>
+<!-- Quick Document Actions -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<button class="h-10 px-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md flex items-center gap-1.5 transition-colors" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span>Print Document</span>
+</button>
+<button class="h-10 px-space-sm rounded-xl bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md flex items-center gap-1.5 shadow-sm transition-colors" onclick="triggerDownloadDraft()" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download PDF Draft</span>
+</button>
+</div>
+</div>
+<!-- Editable Document Metadata Bar -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs bg-surface-container-low p-space-sm rounded-xl font-body-sm text-body-sm">
+<div>
+<span class="block text-outline font-label-sm text-label-sm uppercase">Document Version</span>
+<span class="font-semibold text-on-surface">Draft 2.4 (Pre-Counsel Review)</span>
+</div>
+<div>
+<span class="block text-outline font-label-sm text-label-sm uppercase">Last Updated</span>
+<span class="font-semibold text-on-surface">18 October 2024</span>
+</div>
+<div>
+<span class="block text-outline font-label-sm text-label-sm uppercase">Effective Status</span>
+<span class="font-semibold text-tertiary">Pending Legal Ratification</span>
+</div>
+<div>
+<span class="block text-outline font-label-sm text-label-sm uppercase">Jurisdiction</span>
+<span class="font-semibold text-on-surface">Republic of India</span>
+</div>
+</div>
+<!-- Prominent Legal Counsel Warning Notice -->
+<aside aria-label="Legal Counsel Advisory" class="bg-tertiary-fixed/30 rounded-xl p-space-md flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[24px] shrink-0 mt-0.5">gavel</span>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<p class="font-label-lg text-label-lg text-tertiary font-bold tracking-tight uppercase">Statutory Draft &amp; Pre-Counsel Notice</p>
+<span class="bg-tertiary-fixed-dim/60 text-on-tertiary-fixed px-1.5 py-0.5 rounded-lg font-label-sm text-label-sm">Mandatory Legal Notice</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            This document outlines platform technical operations, coarse geolocation safeguards, and data governance practices. Wording contains bracketed editable placeholders <span class="bg-surface-container px-1 py-0.5 rounded font-mono text-[13px] text-primary">[Entity Legal Name Pvt. Ltd.]</span> and must be reviewed, tailored, and signed off by certified Indian advocate counsel prior to public deployment under the <strong class="text-on-surface">Digital Personal Data Protection (DPDP) Act, 2023</strong> and the <strong class="text-on-surface">Information Technology Act, 2000</strong>.
+          </p>
+</div>
+</aside>
+<!-- Segmented High-Contrast Policy Tab Switcher -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm pt-space-xs">
+<div class="inline-flex bg-surface-container p-1 rounded-xl gap-1" role="tablist">
+<button aria-controls="panel-privacy" aria-selected="true" class="flex items-center gap-2 px-space-md py-2 rounded-lg font-label-lg text-label-lg transition-all shadow-sm bg-primary text-on-primary" id="tab-btn-privacy" onclick="switchPolicyTab('privacy')" role="tab">
+<span class="material-symbols-outlined text-[18px]">security</span>
+<span>Privacy Policy</span>
+</button>
+<button aria-controls="panel-terms" aria-selected="false" class="flex items-center gap-2 px-space-md py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" id="tab-btn-terms" onclick="switchPolicyTab('terms')" role="tab">
+<span class="material-symbols-outlined text-[18px]">gavel</span>
+<span>Terms of Use</span>
+</button>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+            NPPA Ceiling Aligned
+          </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">encrypted</span>
+            Zero Prescription Retention
+          </span>
+</div>
+</div>
+</header>
+<!-- Mobile Table of Contents Accordion Toggle -->
+<div class="lg:hidden">
+<button class="w-full bg-surface-container-lowest p-space-md rounded-xl flex items-center justify-between text-on-surface font-label-lg text-label-lg shadow-sm" onclick="toggleMobileToc()" type="button">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">format_list_bulleted</span>
+<span>Document Navigation &amp; Table of Contents</span>
+</span>
+<span class="material-symbols-outlined text-outline transition-transform duration-200" id="mobile-toc-chevron">expand_more</span>
+</button>
+<div class="hidden mt-2 bg-surface-container-lowest rounded-xl p-space-md shadow-sm" id="mobile-toc-drawer">
+<div class="space-y-1" id="mobile-toc-links-container">
+<!-- Dynamically populated or mirrored via JS -->
+</div>
+</div>
+</div>
+<!-- 3. Two-Column Structural Layout (Sidebar + Long-Form Body) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Sticky Sidebar: Table of Contents & Redressal Desk -->
+<aside class="hidden lg:block lg:col-span-4 sticky top-20 space-y-space-md">
+<!-- Table of Contents Container -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Document Contents</h2>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline bg-surface-container-low px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span id="read-time-indicator">8 min read</span>
+</div>
+</div>
+<!-- Dynamic Reading Progress Meter -->
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-0 transition-all duration-150" id="reading-progress-bar"></div>
+</div>
+<!-- Privacy Policy TOC Navigation Items -->
+<nav aria-label="Privacy Policy Table of Contents" class="space-y-1 pt-space-xs" id="toc-privacy">
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="pp-sec-1" href="#pp-sec-1">
+              1. Introduction &amp; Platform Scope
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="pp-sec-2" href="#pp-sec-2">
+              2. Data Collection &amp; Use
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="pp-sec-3" href="#pp-sec-3">
+              3. Account &amp; Location Data
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="pp-sec-4" href="#pp-sec-4">
+              4. Sensitive Health Data Exclusion
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="pp-sec-5" href="#pp-sec-5">
+              5. Data Sharing &amp; Third Parties
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="pp-sec-6" href="#pp-sec-6">
+              6. Data Security &amp; Storage
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="pp-sec-7" href="#pp-sec-7">
+              7. Retention &amp; Deletion Rights
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="pp-sec-8" href="#pp-sec-8">
+              8. User Choices &amp; Grievance Redressal
+            </a>
+</nav>
+<!-- Terms of Use TOC Navigation Items (Hidden when Privacy active) -->
+<nav aria-label="Terms of Use Table of Contents" class="space-y-1 pt-space-xs hidden" id="toc-terms">
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="tou-sec-1" href="#tou-sec-1">
+              1. Acceptance &amp; Platform Scope
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="tou-sec-2" href="#tou-sec-2">
+              2. Pharmacy-Submitted Price &amp; Stock Data
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="tou-sec-3" href="#tou-sec-3">
+              3. Limitations of Reported Information
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="tou-sec-4" href="#tou-sec-4">
+              4. User Responsibilities &amp; Conduct
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="tou-sec-5" href="#tou-sec-5">
+              5. Pharmacy Partner Participation Terms
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="tou-sec-6" href="#tou-sec-6">
+              6. Intellectual Property &amp; Civic Data
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="tou-sec-7" href="#tou-sec-7">
+              7. Liability, Disclaimers &amp; Indemnity
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="tou-sec-8" href="#tou-sec-8">
+              8. Governing Law &amp; Dispute Resolution
+            </a>
+<a class="toc-link block px-2.5 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" data-section="tou-sec-9" href="#tou-sec-9">
+              9. Grievance Officer &amp; Legal Notices
+            </a>
+</nav>
+</div>
+<!-- Statutory Nodal Grievance Contact Card -->
+<div class="bg-surface-container-low rounded-xl p-space-md space-y-space-xs shadow-sm">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px]">contact_mail</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Nodal Grievance Officer</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Designated in compliance with the Digital Personal Data Protection Act, 2023 &amp; Information Technology Rules, 2021:
+          </p>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg space-y-1 font-body-sm text-body-sm">
+<p><strong class="text-on-surface">Officer:</strong> <span class="text-primary font-mono text-[13px]">[Nodal Grievance Officer Placeholder]</span></p>
+<p><strong class="text-on-surface">Direct Email:</strong> <a class="text-primary underline" href="mailto:grievance@medicompare.in">grievance@medicompare.in</a></p>
+<p><strong class="text-on-surface">Physical Office:</strong> <span class="text-on-surface-variant">[Registered Corporate Office, 80 Feet Rd, 4th Block, Koramangala, Bengaluru, Karnataka 560034]</span></p>
+<p><strong class="text-on-surface">Statutory Response Window:</strong> <span class="text-secondary font-medium">Within 30 business days</span></p>
+</div>
+<button class="w-full mt-2 py-1.5 px-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm text-center flex items-center justify-center gap-1.5 transition-colors" onclick="navigator.clipboard.writeText('grievance@medicompare.in'); showToast('Grievance email copied');" type="button">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+<span>Copy Grievance Desk Address</span>
+</button>
+</div>
+<!-- Quick Summary Factoid -->
+<div class="bg-secondary-container/20 rounded-xl p-space-md flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">verified</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Zero-Login Price Transparency</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              MediCompare does not gate medicine prices behind accounts, phone numbers, or OTP authentications.
+            </p>
+</div>
+</div>
+</aside>
+<!-- 4. Main Long-Form Content Area -->
+<main class="w-full lg:col-span-8 flex flex-col gap-space-lg">
+<!-- ========================================== -->
+<!-- TAB 1: PRIVACY POLICY SECTION              -->
+<!-- ========================================== -->
+<div class="flex flex-col gap-space-lg" id="panel-privacy">
+<!-- Section 1 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="pp-sec-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 01 // Baseline Scope</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('pp-sec-1')" title="Copy direct link to this section" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">1. Introduction &amp; Platform Scope</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                Welcome to <strong class="text-on-surface">MediCompare</strong> (referred to herein as "the Platform", "we", "us", or "our"), operated by <span class="bg-surface-container px-1.5 py-0.5 rounded font-mono text-[14px] text-primary">[Entity Legal Name Pvt. Ltd.]</span>, a registered company incorporated under the Companies Act, 2013, with its principal registered office at <span class="bg-surface-container px-1.5 py-0.5 rounded font-mono text-[14px] text-primary">[Registered Office Address, Koramangala, Bengaluru, Karnataka 560034]</span>.
+              </p>
+<p>
+                MediCompare operates as an independent civic digital utility designed to empower Indian citizens with real-time, transparent medicine price indexing and verified neighborhood pharmacy inventory availability. Our explicit core philosophy is <em class="text-on-surface font-medium">data minimization by design</em>: we believe equitable access to life-saving pharmaceutical pricing should never be contingent upon surrendering personal health profiles, contact lists, or diagnostic documentation.
+              </p>
+<p>
+                This Privacy Policy sets forth our clear, unambiguous commitments regarding the collection, processing, coarse localization, storage, and non-monetization of digital interactions when you visit or utilize the Platform.
+              </p>
+</div>
+</article>
+<!-- Section 2 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="pp-sec-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 02 // Telemetry &amp; Logs</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('pp-sec-2')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">2. Data Collection and Use</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                In order to serve rapid medicine comparisons and calculate geographical distance to physical pharmacies, we collect strictly scoped categories of operational data:
+              </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm my-space-sm">
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-1">
+<div class="flex items-center gap-2 text-primary font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined text-[20px]">search</span>
+<span>What We Collect</span>
+</div>
+<ul class="font-body-md text-body-md text-on-surface-variant space-y-1.5 list-disc pl-5 pt-1">
+<li>Medicine salt queries (e.g., "Paracetamol 650mg", "Metformin 500mg").</li>
+<li>Requested Postal Index Numbers (PIN Codes) or locality names.</li>
+<li>Coarse telemetry (truncated IP addresses, browser user-agent, cache timings).</li>
+<li>Voluntary feedback form text, submitted email address, and timestamp.</li>
+</ul>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-1">
+<div class="flex items-center gap-2 text-error font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined text-[20px]">block</span>
+<span>What We Never Collect</span>
+</div>
+<ul class="font-body-md text-body-md text-on-surface-variant space-y-1.5 list-disc pl-5 pt-1">
+<li>No patient clinical histories, symptoms, or diagnoses.</li>
+<li>No physical doctor prescriptions or diagnostic PDFs.</li>
+<li>No Aadhaar numbers, ABHA Health IDs, or national identifiers.</li>
+<li>No financial credentials, UPI IDs, credit/debit card tokens, or bank links.</li>
+</ul>
+</div>
+</div>
+<p>
+                The limited technical query logs we retain are analyzed strictly in an aggregated, anonymized format to compute civic shortage alerts, observe seasonal price spikes under National Pharmaceutical Pricing Authority (NPPA) ceiling benchmarks, and optimize server response latency across 2G/3G mobile networks.
+              </p>
+</div>
+</article>
+<!-- Section 3 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="pp-sec-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 03 // Identity &amp; Geolocation</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('pp-sec-3')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">3. Account &amp; Location Data</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+<strong class="text-on-surface">No Mandatory User Registration:</strong> Accessing MediCompare's complete directory—including drug generic formulations, pharmacy telephone contacts, operating hours, and live inventory timestamps—does not require account creation, mobile OTP verification, or social media logins.
+              </p>
+<p>
+<strong class="text-on-surface">Ephemeral Client-Side Geolocation:</strong> If you elect to grant browser geolocation permission via your device, your precise latitude and longitude coordinates are processed purely within your device’s local browser memory to compute driving distances to nearby chemists. These precise coordinates are <strong class="text-on-surface">never recorded, stored, or indexed on our backend servers</strong>. Backend requests communicate only the generalized 6-digit PIN code or neighborhood cluster ID.
+              </p>
+</div>
+</article>
+<!-- Section 4 (Critical Callout: Sensitive Health Data Exclusion) -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="pp-sec-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 04 // Statutory Health Exclusion</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('pp-sec-4')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">4. Explicit Non-Collection of Sensitive Health Data</h2>
+<div class="bg-tertiary-fixed/20 p-space-md rounded-xl space-y-space-xs">
+<div class="flex items-center gap-2 text-tertiary font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined text-[24px]">health_and_safety</span>
+<span>Critical DPDP Act (2023) Notice</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                Under Section 2(t) of the Digital Personal Data Protection Act, 2023, health data constitutes sensitive personal data requiring specific fiduciary mandates. MediCompare operates solely as an index of retail commodity pricing and store availability.
+              </p>
+<p class="font-body-md text-body-md text-on-surface font-semibold leading-relaxed">
+                Do NOT send, upload, email, or transmit images of doctor prescriptions, hospital discharge summaries, laboratory pathology reports, or any medical diagnostic files through our feedback or contact forms. Any unsolicited medical files accidentally transmitted will be permanently deleted without examination.
+              </p>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              When verifying Schedule H, H1, or X medications listed on MediCompare, the legal obligation to present, review, and validate physical or electronic doctor prescriptions rests exclusively between the individual consumer and the licensed retail chemist at the physical counter point-of-sale under the Drugs and Cosmetics Act, 1940.
+            </p>
+</article>
+<!-- Section 5 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="pp-sec-5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 05 // Commercial Neutrality</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('pp-sec-5')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">5. Data Sharing, Third Parties &amp; No Commercial Monetization</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+<strong class="text-on-surface">Absolute Prohibition Against Data Brokering:</strong> MediCompare does not sell, lease, rent, license, or monetize citizen search histories, medication queries, or geographic search vectors to pharmaceutical manufacturers, pharmacy chains, health insurance underwriters, or targeted ad networks.
+              </p>
+<p>
+<strong class="text-on-surface">Hosting Infrastructure:</strong> Platform servers, application containers, and databases are strictly hosted within sovereign data centers located within the Republic of India <span class="bg-surface-container px-1 py-0.5 rounded font-mono text-[13px] text-primary">[MeitY-empaneled cloud service provider placeholder]</span> in complete accordance with domestic data residency standards.
+              </p>
+<p>
+<strong class="text-on-surface">Statutory Disclosures:</strong> We disclose logged data only when explicitly compelled by a lawful order, subpoena, or warrant issued by a competent Indian court of jurisdiction or authorized statutory officers of the State Drugs Control Administration or Central Drugs Standard Control Organisation (CDSCO).
+              </p>
+</div>
+</article>
+<!-- Section 6 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="pp-sec-6">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 06 // Encryption &amp; Security</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('pp-sec-6')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">6. Data Security &amp; Storage Standards</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                MediCompare implements robust technological and organizational security safeguards commensurate with ISO/IEC 27001 recommendations and Indian CERT-In directives:
+              </p>
+<ul class="space-y-2 list-disc pl-6">
+<li><strong class="text-on-surface">Encryption in Transit:</strong> All HTTP traffic is enforced over TLS 1.3 protocol utilizing high-grade RSA 2048-bit or ECDSA cipher suites, mitigating man-in-the-middle interception risks.</li>
+<li><strong class="text-on-surface">Encryption at Rest:</strong> Encrypted volumes utilize AES-256 for persistent disk layers and backup snapshots.</li>
+<li><strong class="text-on-surface">Role-Based Access Control (RBAC):</strong> Access to production deployment environments is restricted strictly to authorized engineering personnel through hardware security keys and multi-factor authentication (MFA).</li>
+<li><strong class="text-on-surface">Periodic Vulnerability Audits:</strong> Independent vulnerability assessments and penetration testing (VAPT) are scheduled semi-annually.</li>
+</ul>
+</div>
+</article>
+<!-- Section 7 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="pp-sec-7">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 07 // Retention Schedules</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('pp-sec-7')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">7. Retention &amp; Citizen Deletion Rights</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+<strong class="text-on-surface">Retention Pruning Schedule:</strong> Aggregated, non-personally identifiable search query telemetry is retained for a maximum duration of <span class="bg-surface-container px-1 py-0.5 rounded font-mono text-[13px] text-primary">[90 calendar days placeholder]</span>, after which it is automatically culled and scrubbed via automated cron sanitization routines.
+              </p>
+<p>
+<strong class="text-on-surface">Right to Complete Deletion:</strong> Any citizen who has submitted a feedback communication, price dispute report, or support correspondence holds the full statutory entitlement to request the irreversible erasure of their submitted email and logs. Requests can be submitted directly to our Grievance Desk at <a class="text-primary font-semibold underline" href="mailto:privacy@medicompare.in">privacy@medicompare.in</a>.
+              </p>
+</div>
+</article>
+<!-- Section 8 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="pp-sec-8">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 08 // Citizen Redressal</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('pp-sec-8')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">8. User Choices &amp; Grievance Mechanism</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                In strict compliance with the Digital Personal Data Protection Act, 2023, every data principal interacting with MediCompare enjoys the following rights:
+              </p>
+<ol class="space-y-2 list-decimal pl-6">
+<li><strong class="text-on-surface">Right to Access Information:</strong> Summary of any personal data processed by the platform.</li>
+<li><strong class="text-on-surface">Right to Correction and Erasure:</strong> Rectification of inaccurate contact data or irreversible purging of correspondence records.</li>
+<li><strong class="text-on-surface">Right to Nominate:</strong> The ability to nominate an authorized representative in accordance with DPDP rules.</li>
+<li><strong class="text-on-surface">Right to Grievance Redressal:</strong> Rapid escalation to our designated Nodal Grievance Officer.</li>
+</ol>
+<div class="bg-surface-container-low p-space-md rounded-xl mt-space-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Need to file an official privacy inquiry?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Our legal compliance desk reviews submissions in strict order of receipt.</p>
+</div>
+<a class="px-space-md py-2 rounded-xl bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md shrink-0 transition-colors" href="mailto:grievance@medicompare.in?subject=DPDP%20Data%20Request">
+                  Contact Grievance Desk
+                </a>
+</div>
+</div>
+</article>
+</div>
+<!-- ========================================== -->
+<!-- TAB 2: TERMS OF USE SECTION (Structured)  -->
+<!-- ========================================== -->
+<div class="flex flex-col gap-space-lg hidden" id="panel-terms">
+<!-- Section 1 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="tou-sec-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 01 // Operating Baseline</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('tou-sec-1')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">1. Acceptance &amp; Platform Scope</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                These Terms of Use ("Terms") govern your electronic access and civic utilization of the MediCompare web platform and associated API endpoints provided by <span class="bg-surface-container px-1 py-0.5 rounded font-mono text-[13px] text-primary">[Entity Legal Name Pvt. Ltd.]</span>. By accessing, browsing, or referencing medicine price benchmarks on MediCompare, you express free, informed, and unconditional consent to these Terms.
+              </p>
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-2">
+<div class="flex items-center gap-2 text-primary font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined text-[20px]">info</span>
+<span>Civic Directory Status Disclaimer</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  MediCompare is <strong class="text-on-surface">strictly an independent civic informational directory and indexing platform</strong>. MediCompare is NOT a registered online pharmacy, e-pharmacy distributor, pharmaceutical wholesaler, drug manufacturing facility, or registered medical diagnostic clinic. MediCompare does not warehouse, sell, dispense, ship, or process payments for any prescription or over-the-counter pharmaceuticals.
+                </p>
+</div>
+</div>
+</article>
+<!-- Section 2 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="tou-sec-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 02 // Chemist Contributions</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('tou-sec-2')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">2. Pharmacy-Submitted Price &amp; Stock Data</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                Pharmaceutical pricing and live inventory statuses indexed on MediCompare are compiled through two primary mechanisms:
+              </p>
+<ul class="space-y-2 list-disc pl-6">
+<li><strong class="text-on-surface">Verified Chemist Network Updates:</strong> Direct inventory feeds submitted by independent licensed retail chemists and authorized Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) Kendras.</li>
+<li><strong class="text-on-surface">Statutory Pricing Benchmarks:</strong> Published ceiling prices compiled by the National Pharmaceutical Pricing Authority (NPPA) under the Drugs (Prices Control) Order (DPCO), 2013.</li>
+</ul>
+<p>
+                Every listing explicitly features a verification timestamp (e.g., <em>"Stock verified 2 hours ago"</em>). Users acknowledge that pharmacy inventories fluctuate rapidly during peak business hours.
+              </p>
+</div>
+</article>
+<!-- Section 3 (Limitations & Warnings) -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="tou-sec-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 03 // Real-Time Limitations</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('tou-sec-3')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">3. Limitations of Reported Information</h2>
+<div class="bg-tertiary-fixed/30 p-space-md rounded-xl space-y-space-xs">
+<div class="flex items-center gap-2 text-tertiary font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined text-[24px]">warning</span>
+<span>Indicative Pricing &amp; Inventory Variance</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                Prices and availability figures displayed on this website are indicative references. While MediCompare uses stringent cross-validation heuristics, we cannot guarantee that a reported medicine brand or generic equivalent will remain un-dispensed on physical shelves at the precise moment a user visits a neighborhood pharmacy.
+              </p>
+<p class="font-body-md text-body-md text-on-surface font-semibold leading-relaxed">
+                Users are strongly advised to utilize the integrated one-tap "Call Store" action button to physically confirm formulation availability with the retail pharmacist prior to traveling to the dispensary.
+              </p>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              MediCompare does not provide medical consultations, dosage prescriptions, pharmacological advice, or emergency triage. For any acute health symptoms, please contact the National Emergency Service (112) or consult a licensed physician immediately.
+            </p>
+</article>
+<!-- Section 4 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="tou-sec-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 04 // User Standards</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('tou-sec-4')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">4. User Responsibilities &amp; Conduct</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>As a condition of using this public service, you explicitly agree not to:</p>
+<ul class="space-y-2 list-disc pl-6">
+<li>Deploy automated scrapers, headless crawlers, bots, or extraction scripts without express written API syndication agreements.</li>
+<li>Submit false, misleading, defamatory, or fraudulent pharmacy reviews or stock verification flags.</li>
+<li>Attempt to disrupt platform infrastructure, launch Distributed Denial of Service (DDoS) floods, or tamper with security headers.</li>
+<li>Attempt to bypass statutory Indian pharmacy protocols; Schedule H, H1, and X drugs <strong class="text-on-surface">strictly mandate</strong> the presentation of a valid physical prescription at the retail dispensary counter.</li>
+</ul>
+</div>
+</article>
+<!-- Section 5 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="tou-sec-5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 05 // Chemist Participation</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('tou-sec-5')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">5. Pharmacy Partner Participation Terms</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                Retail chemists and standalone pharmacies seeking listing in the MediCompare directory must maintain valid retail drug licenses (Form 20 and Form 21) issued under the Drugs and Cosmetics Rules, 1945.
+              </p>
+<p>
+                Chemists are explicitly prohibited from submitting misleading discounts, artificial bait pricing, or charging above the designated Maximum Retail Price (MRP). MediCompare reserves the immediate right to suspend, delist, or report offending pharmacy establishments to State Licensing Authorities upon repeated consumer price discrepancy reports.
+              </p>
+</div>
+</article>
+<!-- Section 6 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="tou-sec-6">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 06 // Open Data &amp; IP</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('tou-sec-6')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">6. Intellectual Property &amp; Civic Data</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                The MediCompare software framework, database architecture, design system, brand graphics, and search indexing algorithms are the proprietary intellectual property of <span class="bg-surface-container px-1 py-0.5 rounded font-mono text-[13px] text-primary">[Entity Legal Name Pvt. Ltd.]</span> under the Indian Copyright Act, 1957.
+              </p>
+<p>
+                Public national pharmaceutical schedules, generic formulation names, International Nonproprietary Names (INN), and statutory ceiling prices derived from NPPA gazettes are recognized as open civic public domain records.
+              </p>
+</div>
+</article>
+<!-- Section 7 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="tou-sec-7">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 07 // Warranty Disclaimers</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('tou-sec-7')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">7. Liability, Disclaimers &amp; Indemnity</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p class="uppercase font-label-sm text-label-sm text-outline font-semibold">Standard Statutory Disclaimer</p>
+<p class="font-mono text-[14px] bg-surface-container-low p-space-md rounded-xl text-on-surface-variant leading-relaxed">
+                THE MEDICOMPARE CIVIC PORTAL AND ALL INDEXED DATA ARE PROVIDED STRICTLY ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT WARRANTIES OF ANY NATURE, WHETHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR MEDICAL PURPOSE, OR CONTINUOUS UNINTERRUPTED OPERABILITY.
+              </p>
+<p>
+                To the fullest extent permissible under Indian jurisprudence, MediCompare and its directors, volunteers, and officers shall not be held liable for any direct, indirect, incidental, consequential, or punitive damages resulting from your use of the directory, delayed purchases, pharmacy closures, or medication substitutions made without consulting a licensed physician.
+              </p>
+</div>
+</article>
+<!-- Section 8 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="tou-sec-8">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 08 // Jurisdiction</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('tou-sec-8')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">8. Governing Law &amp; Dispute Resolution</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                These Terms shall be interpreted and governed in accordance with the substantive laws of the <strong class="text-on-surface">Republic of India</strong>.
+              </p>
+<p>
+                Any controversy, dispute, or claim arising out of or relating to this agreement shall first undergo a mandatory informal dispute conciliation period of <span class="bg-surface-container px-1 py-0.5 rounded font-mono text-[13px] text-primary">[30 calendar days placeholder]</span> upon written notice sent to <a class="text-primary underline" href="mailto:legal@medicompare.in">legal@medicompare.in</a>. Should conciliation fail, disputes shall be subject to the exclusive jurisdiction of the competent civil courts situated at <span class="bg-surface-container px-1 py-0.5 rounded font-mono text-[13px] text-primary">[Bengaluru, Karnataka, India placeholder]</span>.
+              </p>
+</div>
+</article>
+<!-- Section 9 -->
+<article class="policy-article bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md scroll-mt-24" id="tou-sec-9">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Section 09 // Statutory Inquiries</span>
+<button class="p-1 rounded-lg text-outline hover:text-primary hover:bg-surface-container-low transition-colors flex items-center gap-1 font-label-sm text-label-sm" onclick="copySectionLink('tou-sec-9')" type="button">
+<span class="material-symbols-outlined text-[18px]">link</span>
+<span class="hidden sm:inline">Permalink</span>
+</button>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">9. Grievance Officer &amp; Official Inquiries</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-space-sm leading-relaxed">
+<p>
+                For official communications, copyright take-down notices, or law enforcement verification inquiries, please direct notices to:
+              </p>
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-1 font-body-md text-body-md text-on-surface">
+<p><strong>Nodal Legal Office:</strong> <span class="text-primary font-mono text-[13px]">[Legal Counsel Department, MediCompare]</span></p>
+<p><strong>Official Electronic Service:</strong> <a class="text-primary underline font-medium" href="mailto:legal@medicompare.in">legal@medicompare.in</a></p>
+<p><strong>Registered Postal Notice:</strong> <span class="text-on-surface-variant">[Entity Legal Name Pvt. Ltd., 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India]</span></p>
+</div>
+</div>
+</article>
+</div>
+<!-- Statutory End-of-Policy Verification Footer Block -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-md text-label-md">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[20px]">verified</span>
+<span>Civic Integrity Seal — Independent Health Accessibility Initiative</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="text-primary hover:underline flex items-center gap-1" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_upward</span>
+<span>Back to Top</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</div>
+<!-- Inline Script for Tab Navigation, TOC Scrollspy, Permalinks & Progress Tracker -->
+<script>
+    // State management
+    let currentPolicyTab = 'privacy';
+
+    function switchPolicyTab(tab) {
+      currentPolicyTab = tab;
+
+      const btnPrivacy = document.getElementById('tab-btn-privacy');
+      const btnTerms = document.getElementById('tab-btn-terms');
+      const panelPrivacy = document.getElementById('panel-privacy');
+      const panelTerms = document.getElementById('panel-terms');
+      const tocPrivacy = document.getElementById('toc-privacy');
+      const tocTerms = document.getElementById('toc-terms');
+      const breadcrumb = document.getElementById('breadcrumb-current');
+      const heroTitle = document.getElementById('page-hero-title');
+      const readIndicator = document.getElementById('read-time-indicator');
+
+      if (tab === 'privacy') {
+        // Tab UI styling
+        btnPrivacy.className = 'flex items-center gap-2 px-space-md py-2 rounded-lg font-label-lg text-label-lg transition-all shadow-sm bg-primary text-on-primary';
+        btnPrivacy.setAttribute('aria-selected', 'true');
+        btnTerms.className = 'flex items-center gap-2 px-space-md py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all';
+        btnTerms.setAttribute('aria-selected', 'false');
+
+        // Panel visibility
+        panelPrivacy.classList.remove('hidden');
+        panelTerms.classList.add('hidden');
+
+        // TOC visibility
+        tocPrivacy.classList.remove('hidden');
+        tocTerms.classList.add('hidden');
+
+        // Text updates
+        breadcrumb.innerText = 'Privacy Policy';
+        heroTitle.innerText = 'MediCompare Privacy Policy';
+        readIndicator.innerText = '8 min read';
+      } else {
+        // Tab UI styling
+        btnTerms.className = 'flex items-center gap-2 px-space-md py-2 rounded-lg font-label-lg text-label-lg transition-all shadow-sm bg-primary text-on-primary';
+        btnTerms.setAttribute('aria-selected', 'true');
+        btnPrivacy.className = 'flex items-center gap-2 px-space-md py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all';
+        btnPrivacy.setAttribute('aria-selected', 'false');
+
+        // Panel visibility
+        panelTerms.classList.remove('hidden');
+        panelPrivacy.classList.add('hidden');
+
+        // TOC visibility
+        tocTerms.classList.remove('hidden');
+        tocPrivacy.classList.add('hidden');
+
+        // Text updates
+        breadcrumb.innerText = 'Terms of Use';
+        heroTitle.innerText = 'MediCompare Terms of Use';
+        readIndicator.innerText = '11 min read';
+      }
+
+      // Synchronize mobile TOC
+      syncMobileToc();
+      updateReadingProgress();
+      window.scrollTo({ top: 120, behavior: 'smooth' });
+    }
+
+    // Mobile TOC Drawer Toggle
+    function toggleMobileToc() {
+      const drawer = document.getElementById('mobile-toc-drawer');
+      const chevron = document.getElementById('mobile-toc-chevron');
+      if (drawer.classList.contains('hidden')) {
+        drawer.classList.remove('hidden');
+        chevron.style.transform = 'rotate(180deg)';
+        syncMobileToc();
+      } else {
+        drawer.classList.add('hidden');
+        chevron.style.transform = 'rotate(0deg)';
+      }
+    }
+
+    function syncMobileToc() {
+      const mobileContainer = document.getElementById('mobile-toc-links-container');
+      const activeTocNav = currentPolicyTab === 'privacy' 
+        ? document.getElementById('toc-privacy') 
+        : document.getElementById('toc-terms');
+      
+      mobileContainer.innerHTML = '';
+      const links = activeTocNav.querySelectorAll('a');
+      links.forEach(link => {
+        const cloned = document.createElement('a');
+        cloned.href = link.href;
+        cloned.textContent = link.textContent;
+        cloned.className = 'block py-2 px-3 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors';
+        cloned.onclick = () => {
+          document.getElementById('mobile-toc-drawer').classList.add('hidden');
+          document.getElementById('mobile-toc-chevron').style.transform = 'rotate(0deg)';
+        };
+        mobileContainer.appendChild(cloned);
+      });
+    }
+
+    // Permalinks & Clipboard Feedback
+    function copySectionLink(sectionId) {
+      const url = window.location.origin + window.location.pathname + '#' + sectionId;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(() => {
+          showToast('Section permalink copied to clipboard');
+        }).catch(() => {
+          fallbackPrompt(url);
+        });
+      } else {
+        fallbackPrompt(url);
+      }
+    }
+
+    function fallbackPrompt(url) {
+      window.prompt('Copy section link:', url);
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('copy-toast');
+      toast.querySelector('span:last-child').innerText = message;
+      toast.classList.remove('translate-y-16', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-16', 'opacity-0');
+      }, 2600);
+    }
+
+    function triggerDownloadDraft() {
+      showToast('Generating official PDF draft package...');
+      setTimeout(() => {
+        window.print();
+      }, 600);
+    }
+
+    // Reading Progress & Dynamic Scrollspy
+    function updateReadingProgress() {
+      const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+      const bar = document.getElementById('reading-progress-bar');
+      if (bar) {
+        bar.style.width = Math.min(100, Math.max(0, scrolled)) + '%';
+      }
+
+      // Highlight active section in TOC
+      const activeArticles = currentPolicyTab === 'privacy'
+        ? document.querySelectorAll('#panel-privacy .policy-article')
+        : document.querySelectorAll('#panel-terms .policy-article');
+      
+      let currentActiveId = '';
+      activeArticles.forEach(article => {
+        const top = article.getBoundingClientRect().top;
+        if (top <= 160) {
+          currentActiveId = article.id;
+        }
+      });
+
+      const tocNav = currentPolicyTab === 'privacy' 
+        ? document.getElementById('toc-privacy') 
+        : document.getElementById('toc-terms');
+      
+      const tocLinks = tocNav.querySelectorAll('.toc-link');
+      tocLinks.forEach(link => {
+        if (link.getAttribute('data-section') === currentActiveId) {
+          link.classList.add('bg-primary/10', 'text-primary', 'font-semibold');
+          link.classList.remove('text-on-surface-variant');
+        } else {
+          link.classList.remove('bg-primary/10', 'text-primary', 'font-semibold');
+          link.classList.add('text-on-surface-variant');
+        }
+      });
+    }
+
+    // Initialize on window load and handle direct hash anchors
+    window.addEventListener('DOMContentLoaded', () => {
+      syncMobileToc();
+      
+      // Auto-detect anchor hashtag in URL
+      const hash = window.location.hash;
+      if (hash && hash.startsWith('#tou-sec')) {
+        switchPolicyTab('terms');
+        setTimeout(() => {
+          const el = document.querySelector(hash);
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }, 150);
+      } else if (hash && hash.startsWith('#pp-sec')) {
+        switchPolicyTab('privacy');
+        setTimeout(() => {
+          const el = document.querySelector(hash);
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }, 150);
+      }
+
+      window.addEventListener('scroll', updateReadingProgress, { passive: true });
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl"><div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl flex flex-col gap-space-lg"><div class="bg-surface-container rounded-xl p-space-md flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-secondary text-[24px]">verified</span><div><p class="font-headline-sm text-headline-sm text-on-surface">Verified Pricing Transparency Framework</p><p class="font-body-sm text-body-sm text-on-surface-variant">Displaying medicine ceiling tariffs and formulations in accordance with NPPA guidelines.</p></div></div><div class="flex items-center gap-space-xs bg-surface px-space-sm py-1 rounded-xl"><span class="font-label-sm text-label-sm text-secondary font-semibold">National Health Portal Partner</span></div></div><div class="grid grid-cols-1 md:grid-cols-4 gap-space-lg pt-space-sm"><div class="space-y-space-xs md:col-span-1"><div class="flex items-center gap-space-xs text-primary"><span class="material-symbols-outlined text-[24px] text-primary">local_pharmacy</span><span class="font-headline-sm text-headline-sm text-primary">MediCompare</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Independent civic price indexing and verified neighborhood pharmacy inventory directory for equitable essential medicines access across India.</p></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Quick Directory</h4><ul class="space-y-space-xs"><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-us" href="#">About Us</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact-and-feedback" href="#">Contact</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="faqs" href="#">FAQs</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="terms-of-service" href="#">Terms of Service</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="feedback" href="#">Feedback</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Chemist Network</h4><ul class="space-y-space-xs"><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="nearby-pharmacies" href="#">Nearby Retail Chemists</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="chemist-partner-portal" href="#">Partner Chemist Login</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="inventory-verification" href="#">Live Stock Protocol</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="generic-drug-registry" href="#">Jan Aushadhi Equivalents</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Location Node</h4><div class="bg-surface p-space-sm rounded-xl space-y-space-xs"><div class="flex items-center gap-space-xs text-primary"><span class="material-symbols-outlined text-[16px]">pin_drop</span><span class="font-label-md text-label-md text-on-surface">Active Coverage Hub</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Koramangala, Bengaluru - 560034</p><p class="font-label-sm text-label-sm text-secondary font-medium">142 Verified Chemists Online</p></div></div></div><div class="bg-surface rounded-xl p-space-md space-y-space-xs"><div class="flex items-center gap-space-xs text-tertiary-container"><span class="material-symbols-outlined text-[20px] text-tertiary-container">health_and_safety</span><span class="font-label-lg text-label-lg text-tertiary-container">Regulatory &amp; Statutory Medical Advisory</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">MediCompare operates strictly as a civic pricing aggregator and independent pharmaceutical stock accessibility directory under DPCO (Drugs Prices Control Order) and CDSCO (Central Drugs Standard Control Organisation) standards. MediCompare does not sell, dispense, or fulfill prescription drugs. Schedule H, H1, and X medications require a physical prescription issued by a registered medical practitioner upon physical store verification at partner pharmacies. Maximum Retail Prices (MRP) shown are indexed against official National Pharmaceutical Pricing Authority benchmarks.</p></div><div class="flex flex-col sm:flex-row items-center justify-between pt-space-sm font-body-sm text-body-sm text-outline gap-space-xs"><p>© 2024 MediCompare India Civic Health Infrastructure. Open Public Access Initiative.</p><p class="font-label-sm text-label-sm text-outline">DPCO / CDSCO Compliant Registry</p></div></div></footer></body></html>

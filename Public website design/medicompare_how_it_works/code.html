@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-fixed":"#331200","on-primary-container":"#9be8dc","tertiary-fixed":"#ffdbca","primary":"#005149","primary-fixed":"#a3f1e4","secondary-fixed-dim":"#79db8d","surface-container-highest":"#d9e3f6","on-primary":"#ffffff","secondary-container":"#92f5a4","tertiary-fixed-dim":"#ffb68e","primary-fixed-dim":"#87d5c8","on-tertiary":"#ffffff","background":"#f8f9ff","surface-variant":"#d9e3f6","on-primary-fixed":"#00201c","surface-container-low":"#eff4ff","surface-bright":"#f8f9ff","secondary-fixed":"#95f8a7","on-secondary-fixed-variant":"#005323","inverse-on-surface":"#eaf1ff","on-secondary":"#ffffff","surface-dim":"#d0dbed","surface":"#f8f9ff","surface-container":"#e6eeff","primary-container":"#116b61","on-surface-variant":"#3f4947","surface-container-lowest":"#ffffff","on-tertiary-container":"#ffd1b9","on-error-container":"#93000a","error-container":"#ffdad6","on-secondary-fixed":"#00210a","outline":"#6f7977","inverse-primary":"#87d5c8","inverse-surface":"#27313f","on-surface":"#121c2a","on-background":"#121c2a","on-error":"#ffffff","tertiary-container":"#9d4600","on-tertiary-fixed-variant":"#763300","on-primary-fixed-variant":"#005048","on-secondary-container":"#007233","secondary":"#006d30","outline-variant":"#bec9c6","error":"#ba1a1a","tertiary":"#783400","surface-container-high":"#dee9fc","surface-tint":"#0f6a60"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-lg":"1.5rem","space-xl":"2rem","margin":"1rem","gutter":"1rem","space-sm":"0.5rem","margin-desktop":"2.5rem","margin-tablet":"1.5rem","space-md":"1rem","space-xs":"0.25rem","gutter-desktop":"1.5rem"},fontFamily:{"body-sm":["Inter"],"body-md":["Inter"],"price-hero":["Manrope"],"headline-sm":["Manrope"],"headline-lg":["Manrope"],"headline-md":["Manrope"],"body-lg":["Inter"],"price-table":["Manrope"],"label-lg":["Inter"],"display-lg-mobile":["Manrope"],"label-md":["Inter"],"label-sm":["Inter"],"headline-lg-mobile":["Manrope"],"display-lg":["Manrope"]},fontSize:{"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"price-hero":["28px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"800"}],"headline-sm":["16px",{"lineHeight":"22px","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["20px",{"lineHeight":"26px","letterSpacing":"-0.005em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"price-table":["18px",{"lineHeight":"22px","fontWeight":"700"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"600"}],"display-lg-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-lg-mobile":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-xs text-primary decoration-transparent" data-path="home" href="#"><span class="material-symbols-outlined text-[26px] text-primary">local_pharmacy</span><span class="font-headline-md text-headline-md font-bold tracking-tight text-primary">MediCompare</span></a><button class="hidden sm:flex items-center gap-space-xs bg-surface-container-high hover:bg-surface-container-highest px-3 py-1.5 rounded-full transition-colors" type="button"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span><span class="font-label-md text-label-md text-on-surface">Koramangala, Bengaluru 560034</span><span class="material-symbols-outlined text-[14px] text-on-surface-variant">expand_more</span></button></div><nav class="hidden lg:flex items-center gap-space-md" data-active-classes="bg-primary-container text-on-primary font-bold rounded-lg px-3 py-1.5"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors px-3 py-1.5" data-path="medicine-search" href="#">Medicine Search</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors px-3 py-1.5" data-path="nearby-pharmacies" href="#">Nearby Pharmacies</a><a aria-current="page" class="transition-colors bg-primary-container text-on-primary font-bold rounded-lg px-3 py-1.5" data-path="how-it-works" href="#">How It Works</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors px-3 py-1.5" data-path="for-pharmacies" href="#">For Pharmacies</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:inline-flex font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface px-3 py-2 transition-colors" data-path="sign-in" href="#">Sign In</a><a class="inline-flex items-center justify-center bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-colors shadow-sm" data-path="nearby-pharmacies" href="#">Find Stores</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-4rem)]"><div class="flex flex-col w-full">
+<!-- Top Breadcrumb & Indicator -->
+<section class="w-full bg-surface-container-low py-space-sm">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs font-label-md text-label-md">
+<a class="text-primary hover:underline flex items-center gap-1" data-path="home" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+          Home
+        </a>
+<span class="text-outline-variant font-bold">/</span>
+<span aria-current="page" class="text-on-surface font-semibold">How It Works</span>
+</nav>
+</div>
+</section>
+<!-- Hero Section -->
+<section class="w-full bg-surface py-space-xl lg:py-16">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-lg">
+<div class="inline-flex items-center gap-2 self-start bg-primary-fixed/40 px-3 py-1.5 rounded-full text-on-primary-fixed">
+<span class="material-symbols-outlined text-[18px] text-primary">verified_user</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Civic Health Transparency</span>
+</div>
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+<div class="max-w-3xl flex flex-col gap-space-md">
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight">
+            A simpler way to compare medicine prices
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            MediCompare is a free public directory that helps you check medicine prices across local licensed pharmacies and Pradhan Mantri Jan Aushadhi Kendras before leaving home. No hidden subscriptions, no middlemen, and no online deliveries.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm shrink-0">
+<a class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3.5 rounded-xl shadow-md transition-colors" data-path="medicine-search" href="#">
+<span class="material-symbols-outlined text-[20px]">search</span>
+            Search medicines
+          </a>
+<a class="inline-flex items-center justify-center gap-2 bg-surface-container-lowest hover:bg-surface-container text-primary font-label-lg text-label-lg px-6 py-3.5 rounded-xl shadow-sm transition-colors" data-path="nearby-pharmacies" href="#">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+            Find nearby pharmacies
+          </a>
+</div>
+</div>
+<!-- Trust Badges Strip -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm pt-space-md">
+<div class="flex items-center gap-space-sm bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container text-[22px]">currency_rupee_circle</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">100% Free Resource</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Zero hidden convenience fees or paywalls</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary-fixed text-[22px]">menu_book</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Indian Pharmacopoeia</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Standardized chemical nomenclature (IP)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-[22px]">storefront</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Local Chemist Focus</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Direct physical dispensation only</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Photographic Trust Feature: Pharmacist & Community -->
+<section class="w-full bg-surface-container-low py-space-lg">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="relative w-full rounded-2xl overflow-hidden shadow-md bg-surface-container">
+<img class="w-full h-64 md:h-80 object-cover" data-alt="An experienced Indian pharmacist in a clean white coat standing behind a neighborhood pharmacy dispensary counter in Bangalore, carefully reading a doctor prescription for an elderly couple with neatly arranged medicine shelves in warm natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM-5TJMKkfyH09IWBqfGjprWFp5nFa78gYTWyIGRege2synwQuLNMF0DVfE8lHXsOz6cQWbxuZdW69Rm6JIoMERoU8_-mhJyScX4DMffbGiVMYG7NJqwtNyyYi7-Co9eSoFTpJK2PWtf3PYWvjOiuBnMMqm57upx0vyUhJzDEggQBq-2bMRl-l1eas0tdYZAGYfNMVmjB9xkCakIw6vFkl3j_dH6Lv_OwoxbnAAdNi"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/40 to-transparent flex flex-col justify-end p-space-lg md:p-space-xl">
+<div class="max-w-2xl text-inverse-on-surface flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-fixed">Civic Responsibility</span>
+<h2 class="font-headline-lg text-headline-lg font-bold">Empowering neighborhood healthcare counters</h2>
+<p class="font-body-md text-body-md text-surface-variant">
+              Every year, Indian households spend an unnecessary 40% to 75% on daily chronic care medicines due to asymmetric pricing. We bridge that gap with open data.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Three Numbered Core Steps -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs text-center max-w-2xl mx-auto">
+<span class="font-label-md text-label-md text-primary font-bold tracking-wider uppercase">Simple User Guide</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">How to use MediCompare in 3 simple steps</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Designed with high legibility for senior citizens, caregivers, and first-time digital users.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Step 1 -->
+<div class="flex flex-col bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-space-md">
+<span class="px-3 py-1 bg-primary text-on-primary font-headline-sm text-headline-sm rounded-full">Step 1</span>
+<span class="material-symbols-outlined text-[32px] text-primary">search_insights</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">Search by medicine name or salt</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+            Type your tablet name (e.g. <strong>Dolo 650</strong>) or generic salt composition (<strong>Paracetamol 650mg</strong>) and enter your locality or 6-digit PIN code.
+          </p>
+<div class="mt-auto bg-surface-container p-space-sm rounded-xl flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">pin_drop</span>
+<span class="font-body-sm text-body-sm font-medium">Auto-matches within 3km to 10km radius</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-space-md">
+<span class="px-3 py-1 bg-primary text-on-primary font-headline-sm text-headline-sm rounded-full">Step 2</span>
+<span class="material-symbols-outlined text-[32px] text-primary">compare_arrows</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">Compare transparent local prices</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+            See what nearby licensed retail chemists and government Pradhan Mantri Jan Aushadhi Kendras report for the exact same formulation and strip packaging.
+          </p>
+<div class="mt-auto bg-surface-container p-space-sm rounded-xl flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span class="font-body-sm text-body-sm font-medium">Standardized per-tablet unit pricing</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-space-md">
+<span class="px-3 py-1 bg-primary text-on-primary font-headline-sm text-headline-sm rounded-full">Step 3</span>
+<span class="material-symbols-outlined text-[32px] text-primary">directions_walk</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">Confirm &amp; visit your local chemist</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+            Give the chemist a quick call to ensure immediate stock on hand, carry your physical prescription, and pick up your medicines directly at counter price.
+          </p>
+<div class="mt-auto bg-surface-container p-space-sm rounded-xl flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-tertiary text-[18px]">call</span>
+<span class="font-body-sm text-body-sm font-medium">One-tap direct chemist telephone calling</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Deep-Dive: How Exact Medicine Matching Works -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary font-bold tracking-wider uppercase">Clinical Safety Architecture</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">How exact medicine matching works</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+          To protect patient health, medicine substitution must adhere to rigorous pharmacological standards. We never merge look-alike dosages or approximate strengths.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Explanations Left Column (7 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">scale</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">1. Active Salt &amp; Strength Precision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                We match exact milligrams. For example, 650 mg vs 500 mg tablets are strictly isolated and never grouped together as interchangeable.
+              </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">medication</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">2. Exact Pharmaceutical Form</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Tablets, oral suspensions, syrups, topical ointments, and nasal drops are indexed independently. A liquid syrup is never suggested as an alternative to an oral tablet.
+              </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">timelapse</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">3. Release Mechanism Classification</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                We strictly isolate Plain / Immediate Release from Sustained Release (SR) or Extended Release (PR/ER/CR) formulations. Substituting these without a doctor's guidance can lead to dangerous dosage spikes.
+              </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">calculate</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">4. Unit Price Normalization</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Pharmaceutical manufacturers sell in strips of 10, 15, or bottles of 100ml. We compute transparent per-tablet and per-ml costs so you compare real economic value.
+              </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">handshake</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">5. Prescribed Brand vs. PMBJP Generic Choice</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                We always display the exact branded formulation prescribed by your clinician, while highlighting bioequivalent Jan Aushadhi alternatives so you can consult your doctor with confidence.
+              </p>
+</div>
+</div>
+</div>
+<!-- Comparison Box Right Column (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md sticky top-20">
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-md">
+<div class="flex items-center justify-between pb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Live Unit Price Normalization</span>
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded text-label-sm font-semibold">68% Savings</span>
+</div>
+<div class="flex flex-col gap-space-md mt-space-sm">
+<!-- Item 1: Branded -->
+<div class="bg-surface p-space-md rounded-xl">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold">Prescribed Branded</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Dolo 650 Tablet</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Paracetamol 650 mg • Immediate Release</p>
+</div>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Strip of 15</span>
+</div>
+<div class="flex items-baseline justify-between mt-space-sm pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Total Pack MRP: ₹33.60</span>
+<div class="text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">₹2.24</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"> / tablet</span>
+</div>
+</div>
+</div>
+<!-- Inline Arrow Divider -->
+<div class="flex items-center justify-center gap-2 text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px]">swap_vert</span>
+<span>Bioequivalent generic formulation</span>
+</div>
+<!-- Item 2: Jan Aushadhi Generic -->
+<div class="bg-surface-container-high p-space-md rounded-xl">
+<div class="flex justify-between items-start">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-secondary font-bold">PM Jan Aushadhi Kendra</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Paracetamol 650mg</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Paracetamol 650 mg • Immediate Release</p>
+</div>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Strip of 10</span>
+</div>
+<div class="flex items-baseline justify-between mt-space-sm pt-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Total Pack MRP: ₹7.00</span>
+<div class="text-right">
+<span class="font-price-table text-price-table text-secondary font-bold">₹0.70</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant"> / tablet</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Clarification Notice -->
+<div class="mt-space-md p-space-sm bg-surface rounded-lg flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Unit pricing removes confusion between 10-tablet and 15-tablet pack sizes while maintaining strict chemical parity.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Reported Price vs Verified Current Availability -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-lg">
+<div class="text-center max-w-2xl mx-auto flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-tertiary font-bold tracking-wider uppercase">Data Integrity Standard</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Reported price vs. Verified current availability</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Knowing how we distinguish regulated price listings from rapid retail shelf movement helps you plan store visits without surprises.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Col A: Reported Price -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">price_check</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Parameter A</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Reported Price</h3>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            The selling price last officially reported by the chemist or Jan Aushadhi coordinator, cross-referenced with national regulatory mandates.
+          </p>
+<div class="flex flex-col gap-space-sm bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0">check_circle</span>
+<p class="font-body-sm text-body-sm text-on-surface"><strong>DPCO Compliance:</strong> Matches National Pharmaceutical Pricing Authority (NPPA) ceiling caps.</p>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0">check_circle</span>
+<p class="font-body-sm text-body-sm text-on-surface"><strong>Discount Transparency:</strong> Discloses flat retail concessions (e.g. 10%–20% off branded strips).</p>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0">check_circle</span>
+<p class="font-body-sm text-body-sm text-on-surface"><strong>No Surcharges:</strong> Offline counter prices carry zero delivery charges or online handling marks.</p>
+</div>
+</div>
+<div class="mt-auto bg-surface-container p-space-sm rounded-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">gavel</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Enforced under Drugs (Prices Control) Order, 2013</span>
+</div>
+</div>
+<!-- Col B: Verified Stock & Freshness -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">schedule</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Parameter B</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Verified Stock &amp; Freshness</h3>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Physical chemist inventory shifts minute-by-minute with walk-in footfall. We provide explicit verification timestamps to guide your journey.
+          </p>
+<div class="flex flex-col gap-space-sm bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0">history_toggle_off</span>
+<p class="font-body-sm text-body-sm text-on-surface"><strong>Recent Confirmation:</strong> Look for <em class="text-secondary font-semibold">"Updated 45 mins ago"</em> for high immediate confidence.</p>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">warning</span>
+<p class="font-body-sm text-body-sm text-on-surface"><strong>Stale Indicator (&gt;48 hrs):</strong> Flags <em class="text-tertiary font-semibold">"Availability needs confirmation"</em>. Always telephone first.</p>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">call</span>
+<p class="font-body-sm text-body-sm text-on-surface"><strong>Pre-trip Confirmation:</strong> Tap the phone button directly from the chemist card before traveling long distances.</p>
+</div>
+</div>
+<div class="mt-auto bg-surface-container p-space-sm rounded-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[18px]">verified</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Stock logs synced via Point-of-Sale or chemist confirmation</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Photographic Trust Feature: Pharmacist Verifying Stock -->
+<section class="w-full bg-surface-container-low py-space-lg">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md items-center bg-surface-container-lowest p-space-md rounded-2xl shadow-sm">
+<div class="rounded-xl overflow-hidden h-64 md:h-72">
+<img class="w-full h-full object-cover" data-alt="Close up shot of a certified Indian pharmacist in a clean medical apron using a barcode scanner to check medication batches and drug license records against a desktop terminal in an organized retail pharmacy in Mumbai." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4Y8m5SSLFqYyDv_LYkfqtBA8iNkcxXuZbGjLFDykCKAZtGi-TIDNZj6PGc0e0phpK5umo0oIhNxqSt7lQ-15L3ZyUCj_SYGUBIAKfmb39Tr1-jlL7UhW0HlBmHtkGRVCMYqNzUeyXT7Vs_0CCKtpb-B0Jcx4aphYzJsnDItYmLshkihwm6VlFNZSmRC1hu09nQxszEFCWWAcJ2qQZ1xL6AUeWg4vZ-bstVdoVIGHV"/>
+</div>
+<div class="flex flex-col gap-space-sm p-space-sm md:p-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Strict Licensing Standards</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Only licensed retail chemists are cataloged</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Every store on MediCompare has its state Drug Control Administration retail license (Form 20 and Form 21) verified before being listed. We verify physical existence so you never visit an unverified dispenser.
+          </p>
+<div class="flex items-center gap-space-md pt-space-xs font-label-md text-label-md text-secondary">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+              State FDA License Checks
+            </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">pin_drop</span>
+              Physical Geo-Verification
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Transparency Section -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-lg">
+<div class="max-w-2xl flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary font-bold tracking-wider uppercase">Operating Ethics</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">How participating pharmacies contribute their information</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          We operate as an uncompromised civic utility with zero commercial conflict of interest.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[32px]">point_of_sale</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Direct POS &amp; Self-Reporting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Chemist inventory is fed through three channels: opt-in billing software sync (POS), daily updates by Pradhan Mantri Jan Aushadhi coordinators, and verified pharmacist updates.
+          </p>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[32px]">security</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Statutory Drug Licenses</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Retail chemists must submit valid Form 20 and Form 21 licenses under the Drugs and Cosmetics Act. Expired or unverified counters are removed immediately from public listings.
+          </p>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[32px]">do_not_disturb_on</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Zero Paid Rankings</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            No pharmacy can buy prominent rank, badge of approval, or top-listing positions. Results are sorted strictly by lowest unit price, closest physical distance, or latest verified stock freshness.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 7: Patient Checklist Section -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs text-center max-w-2xl mx-auto">
+<span class="font-label-md text-label-md text-primary font-bold tracking-wider uppercase">Practical Advice</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">What to check before visiting a pharmacy</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Follow these 4 safety precautions to ensure a seamless experience at the dispensing counter.
+        </p>
+</div>
+<div class="max-w-3xl mx-auto w-full flex flex-col gap-space-sm">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">phone_in_talk</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">1. Call ahead for urgent or rare medications</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              For insulin, oncology drugs, cardiac formulations, or rare pediatric suspensions, always use the direct phone number shown on the pharmacy card to ask the pharmacist to hold the pack.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">description</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">2. Carry your physical or valid digital prescription</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Indian drug laws (Schedule H, H1, and X) strictly prohibit dispensing antibiotics, hypertension pills, and psychiatric medicines without a registered medical practitioner's signature.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">access_time</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">3. Check store operating hours &amp; lunch breaks</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Many standalone Indian chemist shops close for afternoon restocking or lunch intervals (typically 2:00 PM – 4:30 PM). View verified operating hours before starting your trip.
+            </p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">health_and_safety</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">4. Inspect expiration dates and intact seals</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              At the billing counter, always confirm the Expiry Date (Exp. Date), Manufacturing Batch Number, and ensure that the foil or blister packaging has not been punctured.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 8: Interactive FAQ Section -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs text-center max-w-2xl mx-auto">
+<span class="font-label-md text-label-md text-primary font-bold tracking-wider uppercase">Frequently Asked Questions</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently asked questions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Clear, plain answers about using MediCompare safely and effectively.</p>
+</div>
+<div class="max-w-3xl mx-auto w-full flex flex-col gap-space-sm" id="faq-accordion">
+<!-- FAQ 1 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden faq-item">
+<button aria-expanded="false" class="w-full p-space-md flex items-center justify-between text-left focus:outline-none faq-btn" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Can I buy or order medicines directly on MediCompare?</span>
+<span class="material-symbols-outlined text-primary text-[24px] transform transition-transform duration-200 faq-icon">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md text-on-surface-variant font-body-md text-body-md hidden faq-answer">
+            No. MediCompare is an informational civic directory, not an online pharmacy. All medicines must be physically purchased and collected from licensed local chemists after verification of a valid doctor's prescription.
+          </div>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden faq-item">
+<button aria-expanded="false" class="w-full p-space-md flex items-center justify-between text-left focus:outline-none faq-btn" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Are generic medicines from Jan Aushadhi Kendras safe?</span>
+<span class="material-symbols-outlined text-primary text-[24px] transform transition-transform duration-200 faq-icon">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md text-on-surface-variant font-body-md text-body-md hidden faq-answer">
+            Yes. Subsidized medicines under the Pradhan Mantri Bharatiya Janaushadhi Pariyojana (PMBJP) scheme contain the exact same active pharmaceutical ingredients (APIs). Each batch is procured from WHO-GMP compliant manufacturers and tested in NABL-accredited national laboratories for therapeutic bioequivalence.
+          </div>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden faq-item">
+<button aria-expanded="false" class="w-full p-space-md flex items-center justify-between text-left focus:outline-none faq-btn" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Why might the store price differ from what is shown online?</span>
+<span class="material-symbols-outlined text-primary text-[24px] transform transition-transform duration-200 faq-icon">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md text-on-surface-variant font-body-md text-body-md hidden faq-answer">
+            While we verify data frequently, pharmaceutical manufacturers periodically revise Maximum Retail Prices (MRP) across new manufacturing batches. Furthermore, some chemists offer special local store discounts. The physical price printed on the pack at the chemist counter is always the official final transaction price.
+          </div>
+</div>
+<!-- FAQ 4 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden faq-item">
+<button aria-expanded="false" class="w-full p-space-md flex items-center justify-between text-left focus:outline-none faq-btn" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Do I have to grant GPS location access to use the service?</span>
+<span class="material-symbols-outlined text-primary text-[24px] transform transition-transform duration-200 faq-icon">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md text-on-surface-variant font-body-md text-body-md hidden faq-answer">
+            No. Your privacy is paramount. You can freely search by typing your neighborhood name, nearby landmark, or 6-digit Indian Postal PIN code (e.g. 560034) without granting device location permissions.
+          </div>
+</div>
+<!-- FAQ 5 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden faq-item">
+<button aria-expanded="false" class="w-full p-space-md flex items-center justify-between text-left focus:outline-none faq-btn" type="button">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Is MediCompare free for patients?</span>
+<span class="material-symbols-outlined text-primary text-[24px] transform transition-transform duration-200 faq-icon">expand_more</span>
+</button>
+<div class="px-space-md pb-space-md text-on-surface-variant font-body-md text-body-md hidden faq-answer">
+            Yes, MediCompare is completely free for all citizens, patients, and families across India. We never charge subscription fees, browsing charges, or referral fees.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 9: Bottom Action Banner / Re-engagement -->
+<section class="w-full bg-surface-container-high py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="bg-primary text-on-primary rounded-2xl p-space-lg md:p-space-xl shadow-lg flex flex-col md:flex-row items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-xl text-left">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed">Ready to start?</span>
+<h2 class="font-headline-lg text-headline-lg font-bold">Ready to check your medicine prices?</h2>
+<p class="font-body-md text-body-md text-on-primary/90">
+            Search active salts, find verified Jan Aushadhi alternatives, and know counter prices before walking down your neighborhood lane.
+          </p>
+<div class="flex items-center gap-1.5 text-on-primary-container font-body-sm text-body-sm mt-space-xs">
+<span class="material-symbols-outlined text-[16px]">support_agent</span>
+<span>Citizen assistance helpline: 1800-180-8080 (National Health Portal)</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm w-full md:w-auto shrink-0">
+<a class="inline-flex items-center justify-center gap-2 bg-surface-container-lowest hover:bg-surface-container text-primary font-label-lg text-label-lg px-6 py-3.5 rounded-xl shadow-md transition-colors" data-path="medicine-search" href="#">
+<span class="material-symbols-outlined text-[20px]">search</span>
+            Search medicines
+          </a>
+<a class="inline-flex items-center justify-center gap-2 bg-primary-container hover:bg-primary-container/80 text-on-primary font-label-lg text-label-lg px-6 py-3.5 rounded-xl shadow-sm transition-colors" data-path="nearby-pharmacies" href="#">
+<span class="material-symbols-outlined text-[20px]">map</span>
+            Find nearby pharmacies
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Inline Vanilla Script for Interactive Accessible FAQ Accordion -->
+<script>
+    (function initFAQ() {
+      const accordion = document.getElementById('faq-accordion');
+      if (!accordion) return;
+
+      const items = accordion.querySelectorAll('.faq-item');
+      items.forEach(item => {
+        const btn = item.querySelector('.faq-btn');
+        const answer = item.querySelector('.faq-answer');
+        const icon = item.querySelector('.faq-icon');
+
+        btn.addEventListener('click', () => {
+          const isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+          // Close all others for crisp focus
+          items.forEach(otherItem => {
+            const otherBtn = otherItem.querySelector('.faq-btn');
+            const otherAnswer = otherItem.querySelector('.faq-answer');
+            const otherIcon = otherItem.querySelector('.faq-icon');
+            otherBtn.setAttribute('aria-expanded', 'false');
+            otherAnswer.classList.add('hidden');
+            otherIcon.classList.remove('rotate-180');
+          });
+
+          // Toggle current
+          if (!isOpen) {
+            btn.setAttribute('aria-expanded', 'true');
+            answer.classList.remove('hidden');
+            icon.classList.add('rotate-180');
+          }
+        });
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface shadow-[0_-1px_6px_rgba(0,0,0,0.02)] mt-space-xl"><div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl mb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs text-primary"><span class="material-symbols-outlined text-[24px]">local_pharmacy</span><span class="font-headline-sm text-headline-sm text-primary">MediCompare</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Empowering healthcare consumers across India with transparent drug pricing, verified active generic compositions, and real-time inventory from neighborhood licensed pharmacies.</p><div class="flex items-center gap-space-xs mt-space-xs"><span class="material-symbols-outlined text-secondary text-[16px]">verified</span><span class="font-label-sm text-label-sm text-secondary">CDSCO Verified Catalog Standards</span></div></div><div class="flex flex-col gap-space-xs"><span class="font-label-lg text-label-lg text-on-surface">Medicine Directory</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="medicine-search" href="#">Generic Substitutes</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="medicine-search" href="#">Chronic Care Formulations</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="medicine-search" href="#">Schedule H Registry</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="medicine-search" href="#">Price Ceiling Tracker (NPPA)</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-lg text-label-lg text-on-surface">Pharmacy Network</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="nearby-pharmacies" href="#">Partner Retailers</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="for-pharmacies" href="#">Pharmacist Onboarding</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="for-pharmacies" href="#">POS Integration</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">Stock Verification Protocol</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-lg text-label-lg text-on-surface">Civic Transparency</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Drug Regulatory Affairs</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Dispute Price Deviation</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Grievance Redressal</a></div></div><div class="bg-surface-container p-space-md rounded-xl mb-space-lg flex flex-col md:flex-row gap-space-md items-start md:items-center"><div class="flex items-center gap-space-xs text-tertiary shrink-0"><span class="material-symbols-outlined text-[20px]">shield</span><span class="font-label-md text-label-md">Regulatory Disclaimer</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">MediCompare is a public price comparison and stock transparency platform. We do not sell, dispense, or deliver prescription drugs. Dispensation of Schedule H, H1, and X drugs strictly requires physical verification of a registered medical practitioner's prescription at the licensed dispensing counter in compliance with Drugs and Cosmetics Act &amp; Rules.</p></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-sm pt-space-md font-body-sm text-body-sm text-on-surface-variant"><p>© 2025 MediCompare India Technologies Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-space-md"><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" href="#">Terms of Dispensation</a><a class="hover:text-on-surface transition-colors" href="#">DPDP Compliance</a></div></div></div></footer></body></html>
